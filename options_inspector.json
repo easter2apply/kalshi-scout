@@ -1,254 +1,62 @@
 {
- "when": 1795381530.588445,
+ "when": 1795990255.6965299,
  "grade": {
   "months": 6.0,
   "budget": 250.0,
-  "setups": 1579,
-  "no_contract": 178,
-  "approved": 1386,
+  "setups": 1563,
+  "no_contract": 174,
+  "approved": 1373,
   "plans": {
    "now": {
     "label": "Current rules (hold weeklies + take profit early)",
     "r": {
-     "n": 426,
-     "win": 0.45305164319248825,
-     "avg": -0.15037089201877935,
-     "total": -64.058
+     "n": 425,
+     "win": 0.4470588235294118,
+     "avg": -0.1520894117647059,
+     "total": -64.638
     },
-    "dollars": -5853.18,
+    "dollars": -5731.05,
     "max_dd": 7158.15,
-    "per_month": 71.0
+    "per_month": 70.83333333333333
    },
    "day_plain": {
     "label": "Old rules (sell everything by 3:40, fixed +60% target)",
     "r": {
-     "n": 435,
-     "win": 0.335632183908046,
-     "avg": -0.09868275862068965,
-     "total": -42.927
+     "n": 434,
+     "win": 0.33410138248847926,
+     "avg": -0.10342165898617511,
+     "total": -44.885
     },
-    "dollars": -3738.6,
+    "dollars": -3754.19,
     "max_dd": 5617.15,
-    "per_month": 72.5
+    "per_month": 72.33333333333333
    },
    "hold_plain": {
     "label": "Hold weeklies, fixed +60% target",
     "r": {
      "n": 404,
-     "win": 0.3094059405940594,
-     "avg": -0.18420544554455445,
-     "total": -74.419
+     "win": 0.3069306930693069,
+     "avg": -0.19110643564356433,
+     "total": -77.207
     },
-    "dollars": -6538.32,
-    "max_dd": 7472.16,
+    "dollars": -6617.88,
+    "max_dd": 7410.39,
     "per_month": 67.33333333333333
    },
    "day_partial": {
     "label": "Sell by 3:40 daily, take profit early",
     "r": {
-     "n": 445,
-     "win": 0.4449438202247191,
-     "avg": -0.07528089887640449,
-     "total": -33.5
+     "n": 443,
+     "win": 0.4401805869074492,
+     "avg": -0.07522121896162529,
+     "total": -33.323
     },
-    "dollars": -2978.86,
+    "dollars": -2796.7,
     "max_dd": 4992.72,
-    "per_month": 74.16666666666667
+    "per_month": 73.83333333333333
    }
   },
   "taken": [
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T15:15:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": 148.8,
-    "r": 1.5,
-    "how": "target",
-    "zero": true,
-    "ask": 1.24,
-    "qty": 2
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T15:30:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": -54.4,
-    "r": -1.0,
-    "how": "stop",
-    "zero": true,
-    "ask": 1.36,
-    "qty": 1
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T16:00:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": -50.8,
-    "r": -1.0,
-    "how": "stop",
-    "zero": true,
-    "ask": 1.27,
-    "qty": 1
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T17:00:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": 7.95,
-    "r": 0.105,
-    "how": "trailing stop",
-    "zero": true,
-    "ask": 0.95,
-    "qty": 2
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T17:30:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": 149.4,
-    "r": 1.5,
-    "how": "target",
-    "zero": true,
-    "ask": 0.83,
-    "qty": 3
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T17:45:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": 3.83,
-    "r": 0.053,
-    "how": "trailing stop",
-    "zero": true,
-    "ask": 0.9,
-    "qty": 2
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-06T18:45:00",
-    "setup": "pullback 15m",
-    "dir": -1,
-    "pl": 41.89,
-    "r": 0.429,
-    "how": "end of day",
-    "zero": false,
-    "ask": 2.44,
-    "qty": 1
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-09T16:00:00",
-    "setup": "crossover 15m",
-    "dir": 1,
-    "pl": 151.2,
-    "r": 3.0,
-    "how": "target",
-    "zero": true,
-    "ask": 1.26,
-    "qty": 1
-   },
-   {
-    "sym": "DIA",
-    "t": "2026-11-09T16:30:00",
-    "setup": "crossover 15m",
-    "dir": 1,
-    "pl": 54.74,
-    "r": 0.58,
-    "how": "trailing stop",
-    "zero": false,
-    "ask": 2.36,
-    "qty": 1
-   },
-   {
-    "sym": "AMZN",
-    "t": "2026-11-10T14:30:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": -98.8,
-    "r": -1.0,
-    "how": "stop",
-    "zero": false,
-    "ask": 2.47,
-    "qty": 1
-   },
-   {
-    "sym": "DIA",
-    "t": "2026-11-10T18:45:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": -95.6,
-    "r": -1.0,
-    "how": "stop",
-    "zero": false,
-    "ask": 2.39,
-    "qty": 1
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-10T19:15:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": 280.8,
-    "r": 3.0,
-    "how": "target",
-    "zero": false,
-    "ask": 2.34,
-    "qty": 1
-   },
-   {
-    "sym": "DIA",
-    "t": "2026-11-11T15:30:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": 56.44,
-    "r": 0.644,
-    "how": "trailing stop",
-    "zero": false,
-    "ask": 2.19,
-    "qty": 1
-   },
-   {
-    "sym": "AMZN",
-    "t": "2026-11-11T17:00:00",
-    "setup": "crossover 15m",
-    "dir": -1,
-    "pl": -112.86,
-    "r": -1.477,
-    "how": "stop",
-    "zero": false,
-    "ask": 1.91,
-    "qty": 1
-   },
-   {
-    "sym": "DIA",
-    "t": "2026-11-12T15:00:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": 22.4,
-    "r": 0.25,
-    "how": "trailing stop",
-    "zero": false,
-    "ask": 2.24,
-    "qty": 1
-   },
-   {
-    "sym": "SPY",
-    "t": "2026-11-12T15:45:00",
-    "setup": "pullback 15m",
-    "dir": 1,
-    "pl": 76.2,
-    "r": 1.5,
-    "how": "target",
-    "zero": true,
-    "ask": 1.27,
-    "qty": 1
-   },
    {
     "sym": "SPY",
     "t": "2026-11-12T16:00:00",
@@ -536,44 +344,236 @@
     "zero": false,
     "ask": 2.36,
     "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-23T16:45:00",
+    "setup": "crossover 15m",
+    "dir": 1,
+    "pl": -59.6,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 1.49,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-23T17:00:00",
+    "setup": "crossover 15m",
+    "dir": 1,
+    "pl": -62.8,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 1.57,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-23T17:15:00",
+    "setup": "crossover 15m",
+    "dir": 1,
+    "pl": -58.0,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 1.45,
+    "qty": 1
+   },
+   {
+    "sym": "DIA",
+    "t": "2026-11-23T17:15:00",
+    "setup": "crossover 15m",
+    "dir": 1,
+    "pl": -138.3,
+    "r": -1.572,
+    "how": "stop",
+    "zero": false,
+    "ask": 2.2,
+    "qty": 1
+   },
+   {
+    "sym": "DIA",
+    "t": "2026-11-24T14:30:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": 23.0,
+    "r": 0.25,
+    "how": "trailing stop",
+    "zero": false,
+    "ask": 2.3,
+    "qty": 1
+   },
+   {
+    "sym": "AMZN",
+    "t": "2026-11-24T15:15:00",
+    "setup": "crossover 15m",
+    "dir": -1,
+    "pl": 133.8,
+    "r": 1.5,
+    "how": "target",
+    "zero": false,
+    "ask": 2.23,
+    "qty": 1
+   },
+   {
+    "sym": "DIA",
+    "t": "2026-11-24T16:15:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": 127.2,
+    "r": 1.5,
+    "how": "target",
+    "zero": false,
+    "ask": 2.12,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-24T17:00:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": 104.4,
+    "r": 1.5,
+    "how": "target",
+    "zero": true,
+    "ask": 1.74,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-24T17:30:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": -65.2,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 1.63,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-24T18:00:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": -92.8,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 1.16,
+    "qty": 2
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-24T19:00:00",
+    "setup": "pullback 15m",
+    "dir": 1,
+    "pl": -226.8,
+    "r": -2.444,
+    "how": "stop",
+    "zero": false,
+    "ask": 2.32,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-25T14:30:00",
+    "setup": "crossover 15m",
+    "dir": -1,
+    "pl": -86.4,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 2.16,
+    "qty": 1
+   },
+   {
+    "sym": "AMZN",
+    "t": "2026-11-25T14:30:00",
+    "setup": "pullback 15m",
+    "dir": -1,
+    "pl": -92.0,
+    "r": -1.0,
+    "how": "stop",
+    "zero": false,
+    "ask": 2.3,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-25T14:45:00",
+    "setup": "crossover 15m",
+    "dir": -1,
+    "pl": 300.0,
+    "r": 3.0,
+    "how": "target",
+    "zero": true,
+    "ask": 2.5,
+    "qty": 1
+   },
+   {
+    "sym": "DIA",
+    "t": "2026-11-25T15:30:00",
+    "setup": "crossover 15m",
+    "dir": -1,
+    "pl": -89.6,
+    "r": -1.0,
+    "how": "stop",
+    "zero": false,
+    "ask": 2.24,
+    "qty": 1
+   },
+   {
+    "sym": "SPY",
+    "t": "2026-11-27T14:30:00",
+    "setup": "crossover 15m",
+    "dir": 1,
+    "pl": -90.8,
+    "r": -1.0,
+    "how": "stop",
+    "zero": true,
+    "ask": 2.27,
+    "qty": 1
    }
   ],
-  "split_label": "Sep 22",
+  "split_label": "Sep 28",
   "first": {
-   "n": 269,
-   "win": 0.44609665427509293,
-   "avg": -0.19682527881040893,
-   "total": -52.946
+   "n": 267,
+   "win": 0.4344569288389513,
+   "avg": -0.20555805243445693,
+   "total": -54.884
   },
   "last": {
-   "n": 157,
-   "win": 0.46496815286624205,
-   "avg": -0.07077707006369427,
-   "total": -11.112
+   "n": 158,
+   "win": 0.46835443037974683,
+   "avg": -0.06173417721518988,
+   "total": -9.754000000000001
   },
   "officers": {
    "The Quant": {
     "yes": {
      "n": 982,
-     "win": 0.38289205702647655,
-     "avg": -0.38131160896130345,
-     "total": -374.448
+     "win": 0.384928716904277,
+     "avg": -0.3714409368635438,
+     "total": -364.755
     },
     "no": {
-     "n": 419,
-     "win": 0.39856801909307876,
-     "avg": -0.27541288782816226,
-     "total": -115.398
+     "n": 407,
+     "win": 0.4004914004914005,
+     "avg": -0.27197297297297296,
+     "total": -110.693
     },
-    "diff": -0.1058987211331412,
-    "verdict": "hurts"
+    "diff": -0.09946796389057083,
+    "verdict": "no real effect"
    },
    "Risk": {
     "yes": {
-     "n": 1401,
-     "win": 0.3875802997858672,
-     "avg": -0.3496402569593148,
-     "total": -489.846
+     "n": 1389,
+     "win": 0.38948884089272856,
+     "avg": -0.34229517638588913,
+     "total": -475.448
     },
     "no": {
      "n": 0,
@@ -586,50 +586,50 @@
    },
    "Momentum": {
     "yes": {
-     "n": 1157,
-     "win": 0.3993085566119274,
-     "avg": -0.31534917891097664,
-     "total": -364.859
+     "n": 1154,
+     "win": 0.4020797227036395,
+     "avg": -0.3073050259965338,
+     "total": -354.63
     },
     "no": {
-     "n": 244,
-     "win": 0.3319672131147541,
-     "avg": -0.5122418032786885,
-     "total": -124.987
+     "n": 235,
+     "win": 0.3276595744680851,
+     "avg": -0.5141191489361702,
+     "total": -120.818
     },
-    "diff": 0.19689262436771188,
+    "diff": 0.20681412293963636,
     "verdict": "helps"
    },
    "Time": {
     "yes": {
-     "n": 1315,
-     "win": 0.38479087452471483,
-     "avg": -0.35267984790874524,
-     "total": -463.774
+     "n": 1302,
+     "win": 0.3878648233486943,
+     "avg": -0.3432542242703533,
+     "total": -446.917
     },
     "no": {
-     "n": 86,
-     "win": 0.43023255813953487,
-     "avg": -0.30316279069767443,
-     "total": -26.072
+     "n": 87,
+     "win": 0.41379310344827586,
+     "avg": -0.3279425287356322,
+     "total": -28.531
     },
-    "diff": -0.0495170572110708,
+    "diff": -0.015311695534721115,
     "verdict": "no real effect"
    },
    "Doubt": {
     "yes": {
-     "n": 677,
-     "win": 0.35893648449039883,
-     "avg": -0.45770457902511075,
-     "total": -309.866
+     "n": 639,
+     "win": 0.35524256651017216,
+     "avg": -0.4546103286384976,
+     "total": -290.496
     },
     "no": {
-     "n": 724,
-     "win": 0.4143646408839779,
-     "avg": -0.24859116022099445,
-     "total": -179.98
+     "n": 750,
+     "win": 0.4186666666666667,
+     "avg": -0.24660266666666666,
+     "total": -184.952
     },
-    "diff": -0.2091134188041163,
+    "diff": -0.20800766197183093,
     "verdict": "hurts"
    },
    "The Reporter": {
@@ -650,122 +650,120 @@
    }
   },
   "take_all": {
-   "n": 1401,
-   "win": 0.3875802997858672,
-   "avg": -0.3496402569593148,
-   "total": -489.846
+   "n": 1389,
+   "win": 0.38948884089272856,
+   "avg": -0.34229517638588913,
+   "total": -475.448
   },
   "council": {
-   "n": 1386,
-   "win": 0.38672438672438675,
-   "avg": -0.3535238095238095,
-   "total": -489.984
+   "n": 1373,
+   "win": 0.38820101966496723,
+   "avg": -0.34747705753823743,
+   "total": -477.086
   },
   "rejected": {
-   "n": 15,
-   "win": 0.4666666666666667,
-   "avg": 0.009200000000000005,
-   "total": 0.13800000000000007
+   "n": 16,
+   "win": 0.5,
+   "avg": 0.10237500000000001,
+   "total": 1.6380000000000001
   },
   "groups": {
    "setup": {
-    "pullback 15m": {
-     "n": 302,
-     "win": 0.4337748344370861,
-     "avg": -0.15689735099337748,
-     "total": -47.383
-    },
     "crossover 15m": {
-     "n": 124,
-     "win": 0.5,
-     "avg": -0.13447580645161292,
-     "total": -16.675
+     "n": 131,
+     "win": 0.4732824427480916,
+     "avg": -0.1561526717557252,
+     "total": -20.456
+    },
+    "pullback 15m": {
+     "n": 294,
+     "win": 0.43537414965986393,
+     "avg": -0.15027891156462586,
+     "total": -44.182
     }
    },
    "sym": {
+    "AMZN": {
+     "n": 76,
+     "win": 0.4605263157894737,
+     "avg": -0.28469736842105264,
+     "total": -21.637
+    },
     "DIA": {
      "n": 123,
      "win": 0.4796747967479675,
-     "avg": -0.12503252032520326,
-     "total": -15.379
-    },
-    "AMZN": {
-     "n": 78,
-     "win": 0.46153846153846156,
-     "avg": -0.30035897435897435,
-     "total": -23.428
+     "avg": -0.12029268292682926,
+     "total": -14.796
     },
     "SPY": {
-     "n": 225,
-     "win": 0.43555555555555553,
-     "avg": -0.11222666666666667,
-     "total": -25.251
+     "n": 226,
+     "win": 0.4247787610619469,
+     "avg": -0.12480088495575221,
+     "total": -28.205000000000002
     }
    },
    "kind": {
     "weeklies": {
-     "n": 232,
-     "win": 0.47413793103448276,
-     "avg": -0.2034956896551724,
-     "total": -47.211
+     "n": 230,
+     "win": 0.46956521739130436,
+     "avg": -0.20644347826086956,
+     "total": -47.482
     },
     "same-day (0DTE)": {
-     "n": 194,
-     "win": 0.42783505154639173,
-     "avg": -0.08684020618556702,
-     "total": -16.847
+     "n": 195,
+     "win": 0.4205128205128205,
+     "avg": -0.08797948717948717,
+     "total": -17.156
     }
    },
    "exit": {
+    "target": {
+     "n": 65,
+     "win": 1.0,
+     "avg": 1.748076923076923,
+     "total": 113.625
+    },
     "stop": {
-     "n": 209,
+     "n": 211,
      "win": 0.0,
-     "avg": -1.0629473684210526,
-     "total": -222.156
+     "avg": -1.0705497630331753,
+     "total": -225.886
     },
     "trailing stop": {
-     "n": 131,
-     "win": 0.9007633587786259,
-     "avg": 0.3720381679389313,
-     "total": 48.737
-    },
-    "target": {
-     "n": 62,
-     "win": 1.0,
-     "avg": 1.7358870967741935,
-     "total": 107.625
-    },
-    "end of day": {
-     "n": 20,
-     "win": 0.5,
-     "avg": 0.03874999999999999,
-     "total": 0.7749999999999999
+     "n": 127,
+     "win": 0.8976377952755905,
+     "avg": 0.36570866141732283,
+     "total": 46.445
     },
     "breakeven": {
      "n": 4,
      "win": 0.75,
      "avg": 0.24025,
      "total": 0.961
+    },
+    "end of day": {
+     "n": 18,
+     "win": 0.4444444444444444,
+     "avg": 0.01205555555555555,
+     "total": 0.21699999999999992
     }
    }
   },
   "monthly": {
-   "2026-05": -496.03,
    "2026-06": -876.16,
    "2026-07": -1200.38,
    "2026-08": -1826.95,
    "2026-09": -1083.38,
    "2026-10": -1355.15,
-   "2026-11": 984.87
+   "2026-11": 610.97
   },
   "no_contract_by_sym": {
-   "AMZN": 178
+   "AMZN": 174
   },
   "advice": [
-   "The options council lost money in the replay (-0.15R a trade over 426 trades). Don't put real money on it as-is.",
+   "The options council lost money in the replay (-0.15R a trade over 425 trades). Don't put real money on it as-is.",
    "\"Sell by 3:40 daily, take profit early\" did better than the current rules (-0.08R vs -0.15R).",
-   "The council is NOT picking better setups than it skips (-0.35R approved vs +0.01R rejected).",
-   "The Quant hurts: his YES setups did 0.11R worse than his NO setups.",
+   "The council is NOT picking better setups than it skips (-0.35R approved vs +0.10R rejected).",
    "Doubt hurts: his YES setups did 0.21R worse than his NO setups."
   ]
  }
