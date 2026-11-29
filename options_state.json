@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1795964719.183272
+  "updated": 1795965018.701995
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1016,7 +1016,7 @@
  "earnings": {
   "dates": {},
   "days_checked": 10,
-  "fetched": 1795921536.893367
+  "fetched": 1795965041.3352149
  },
  "equity": [
   [
@@ -8924,9 +8924,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-11-27",
- "last_deploy": 1795964114.7073057,
- "last_full_run": 1795964719.183272,
- "last_run": 1795964719.183272,
+ "last_deploy": 1795965041.3564966,
+ "last_full_run": 1795965018.701995,
+ "last_run": 1795965018.701995,
  "last_vote": {
   "approved": false,
   "ask": 0,
