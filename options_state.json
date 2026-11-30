@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796069417.10587
+  "updated": 1796069713.604873
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1796052045.544242
  },
  "equity": [
-  [
-   1794717014,
-   695.0
-  ],
   [
    1794717913,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1796068834,
    695.0
+  ],
+  [
+   1796069714,
+   695.0
   ]
  ],
  "errors": [
@@ -8832,8 +8832,8 @@
  },
  "last_daily": "2026-11-29",
  "last_deploy": 1796069115.8920825,
- "last_full_run": 1796069417.10587,
- "last_run": 1796069417.10587,
+ "last_full_run": 1796069713.604873,
+ "last_run": 1796069713.604873,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10346,9 +10346,16 @@
       257.13,
       256.78,
       256.78
+     ],
+     [
+      "3:10",
+      256.86,
+      257.39,
+      256.82,
+      257.39
      ]
     ],
-    "checked": 1796069417.10587,
+    "checked": 1796069713.604873,
     "entered": false,
     "events": [
      {
@@ -10358,7 +10365,7 @@
       "txt": "No setup by 12:00 ET. Done for the day"
      }
     ],
-    "last": 256.78,
+    "last": 257.39,
     "orh": 258.66,
     "orl": 255.83,
     "pair": "AMZN",
@@ -10840,9 +10847,16 @@
       508.67,
       508.54,
       508.55
+     ],
+     [
+      "3:10",
+      508.56,
+      508.68,
+      508.52,
+      508.67
      ]
     ],
-    "checked": 1796069417.10587,
+    "checked": 1796069713.604873,
     "entered": true,
     "events": [
      {
@@ -10876,7 +10890,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 508.55,
+    "last": 508.67,
     "orh": 509.88,
     "orl": 507.955,
     "pair": "DIA",
@@ -11382,9 +11396,16 @@
       733.49,
       732.71,
       732.82
+     ],
+     [
+      "3:10",
+      732.82,
+      733.14,
+      732.64,
+      733.12
      ]
     ],
-    "checked": 1796069417.10587,
+    "checked": 1796069713.604873,
     "entered": false,
     "events": [
      {
@@ -11406,7 +11427,7 @@
       "txt": "No setup by 12:00 ET. Done for the day"
      }
     ],
-    "last": 732.82,
+    "last": 733.12,
     "orh": 733.42,
     "orl": 730.61,
     "pair": "SPY",
@@ -11476,52 +11497,52 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 37.76646982456992,
-   "atr_pips": 1.0632718022492051,
-   "bar": "2026-11-30T19:45:00",
-   "chg": 1.2937984191277645,
-   "close": 257.58,
+   "adx": 36.676482530297164,
+   "atr_pips": 1.0444666843221833,
+   "bar": "2026-11-30T20:00:00",
+   "chg": 1.2190805772936388,
+   "close": 257.39,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 2,
+    "passed": 3,
     "session": false,
     "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover",
-     "MACD against us (up)"
+     "MACD against us (up)",
+     "RSI 60, outside trading hours"
     ]
    },
-   "rsi": 61.30654391372143,
-   "setup": null,
+   "rsi": 59.634200764430524,
+   "setup": "pullback 15m",
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
   },
   "DIA": {
-   "adx": 29.1896254198062,
-   "atr_pips": 0.805975753959622,
-   "bar": "2026-11-30T19:45:00",
-   "chg": 0.19705986678753007,
-   "close": 508.46,
+   "adx": 28.47982628516477,
+   "atr_pips": 0.7669775021791464,
+   "bar": "2026-11-30T20:00:00",
+   "chg": 0.23844243881291854,
+   "close": 508.67,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 2,
+    "passed": 3,
     "session": false,
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "MACD against us (up)"
+     "RSI 60, outside trading hours"
     ]
    },
-   "rsi": 58.144878522099845,
+   "rsi": 59.688876379309164,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -11683,11 +11704,11 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 42.3779325663973,
-   "atr_pips": 1.7842597004408227,
-   "bar": "2026-11-30T19:45:00",
-   "chg": 0.6411752591473823,
-   "close": 733.02,
+   "adx": 41.57025252770977,
+   "atr_pips": 1.729669748489654,
+   "bar": "2026-11-30T20:00:00",
+   "chg": 0.6549049220841603,
+   "close": 733.12,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -11702,7 +11723,7 @@
      "MACD against us (up)"
     ]
    },
-   "rsi": 60.63110224457958,
+   "rsi": 60.96966321035857,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -12113,18 +12134,18 @@
  "tg_offset": 225750261,
  "ticker": [
   {
-   "c": 0.64,
-   "p": "733.02",
+   "c": 0.65,
+   "p": "733.12",
    "s": "SPY"
   },
   {
-   "c": 0.2,
-   "p": "508.46",
+   "c": 0.24,
+   "p": "508.67",
    "s": "DIA"
   },
   {
-   "c": 1.29,
-   "p": "257.58",
+   "c": 1.22,
+   "p": "257.39",
    "s": "AMZN"
   }
  ],
