@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796053520.133314
+  "updated": 1796053815.780062
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8893,9 +8893,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-11-29",
- "last_deploy": 1796052915.2355468,
- "last_full_run": 1796053520.133314,
- "last_run": 1796053520.133314,
+ "last_deploy": 1796053819.464208,
+ "last_full_run": 1796053815.780062,
+ "last_run": 1796053815.780062,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10040,12 +10040,19 @@
       258.38,
       257.55,
       257.74
+     ],
+     [
+      "10:45",
+      257.78,
+      258.06,
+      257.35,
+      258.02
      ]
     ],
-    "checked": 1796053520.133314,
+    "checked": 1796053815.780062,
     "entered": false,
     "events": [],
-    "last": 257.735,
+    "last": 258.02,
     "orh": 258.66,
     "orl": 255.83,
     "pair": "AMZN",
@@ -10162,9 +10169,16 @@
       508.27,
       507.97,
       508.12
+     ],
+     [
+      "10:45",
+      508.2,
+      508.56,
+      508.01,
+      508.56
      ]
     ],
-    "checked": 1796053520.133314,
+    "checked": 1796053815.780062,
     "entered": false,
     "events": [
      {
@@ -10180,7 +10194,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 508.12,
+    "last": 508.56,
     "orh": 509.88,
     "orl": 507.955,
     "pair": "DIA",
@@ -10299,9 +10313,16 @@
       731.59,
       730.68,
       731.18
+     ],
+     [
+      "10:45",
+      731.47,
+      732.03,
+      730.89,
+      731.88
      ]
     ],
-    "checked": 1796053520.133314,
+    "checked": 1796053815.780062,
     "entered": false,
     "events": [
      {
@@ -10317,7 +10338,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 731.18,
+    "last": 731.88,
     "orh": 733.42,
     "orl": 730.61,
     "pair": "SPY",
