@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796051415.72458
+  "updated": 1796051714.602694
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1796008544.6450005
  },
  "equity": [
-  [
-   1794699014,
-   695.0
-  ],
   [
    1794699912,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1796050828,
    695.0
+  ],
+  [
+   1796051715,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,26 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1795100422.200852,
-   "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 504.39 \u00b7 Low 501.30 \u00b7 size $3.09\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "DIA range set: 501.30\u2013504.39",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1795100422.201042,
-   "text": "\ud83d\udccf AMZN opening range is set (9:30\u201310:00 ET)\nHigh 274.00 \u00b7 Low 270.81 \u00b7 size $3.19\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "AMZN range set: 270.81\u2013274.00",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8243,6 +8223,26 @@
    "title": "AMZN range set: 255.83\u2013258.66",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796051719.4376764,
+   "text": "\ud83d\udc40 SPY 10:10 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "SPY breakout watch",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796051719.4377828,
+   "text": "\ud83d\udc40 DIA 10:10 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "DIA breakout watch",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8893,9 +8893,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-11-29",
- "last_deploy": 1796050832.4155512,
- "last_full_run": 1796051415.72458,
- "last_run": 1796051415.72458,
+ "last_deploy": 1796051721.0902343,
+ "last_full_run": 1796051714.602694,
+ "last_run": 1796051714.602694,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9991,12 +9991,19 @@
       257.38,
       256.61,
       256.65
+     ],
+     [
+      "10:10",
+      256.54,
+      256.72,
+      255.96,
+      255.96
      ]
     ],
-    "checked": 1796051415.72458,
+    "checked": 1796051714.602694,
     "entered": false,
     "events": [],
-    "last": 256.655,
+    "last": 255.96,
     "orh": 258.66,
     "orl": 255.83,
     "pair": "AMZN",
@@ -10064,20 +10071,35 @@
       508.52,
       508.2,
       508.52
+     ],
+     [
+      "10:10",
+      508.24,
+      508.45,
+      507.83,
+      507.83
      ]
     ],
-    "checked": 1796051415.72458,
+    "checked": 1796051714.602694,
     "entered": false,
-    "events": [],
-    "last": 508.52,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 610,
+      "t": "10:10",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 507.83,
     "orh": 509.88,
     "orl": 507.955,
     "pair": "DIA",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "610:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    },
    "SPY": {
@@ -10137,20 +10159,35 @@
       731.64,
       730.76,
       730.86
+     ],
+     [
+      "10:10",
+      730.78,
+      731.16,
+      729.95,
+      729.95
      ]
     ],
-    "checked": 1796051415.72458,
+    "checked": 1796051714.602694,
     "entered": false,
-    "events": [],
-    "last": 730.86,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 610,
+      "t": "10:10",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 729.945,
     "orh": 733.42,
     "orl": 730.61,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "610:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    }
   }
@@ -10209,11 +10246,11 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 38.264378401697805,
-   "atr_pips": 1.5862664672315065,
-   "bar": "2026-11-30T14:45:00",
-   "chg": 0.9909945337999961,
-   "close": 256.81,
+   "adx": 38.823144736435275,
+   "atr_pips": 1.5743902794349351,
+   "bar": "2026-11-30T15:00:00",
+   "chg": 0.6567305045420645,
+   "close": 255.96,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -10228,18 +10265,18 @@
      "1-hour trend disagrees"
     ]
    },
-   "rsi": 73.46164568853682,
+   "rsi": 68.24445040315793,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
   },
   "DIA": {
-   "adx": 38.878134968455164,
-   "atr_pips": 1.1981766673305063,
-   "bar": "2026-11-30T14:45:00",
-   "chg": 0.09754463405982829,
-   "close": 507.955,
+   "adx": 39.26898521013711,
+   "atr_pips": 1.2004497632945625,
+   "bar": "2026-11-30T15:00:00",
+   "chg": 0.07291215071138703,
+   "close": 507.83,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -10254,7 +10291,7 @@
      "MACD against us (up)"
     ]
    },
-   "rsi": 64.07702406125594,
+   "rsi": 63.33363650888128,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10416,11 +10453,11 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 42.35278309298802,
-   "atr_pips": 2.6060087996933805,
-   "bar": "2026-11-30T14:45:00",
-   "chg": 0.34186860712569633,
-   "close": 730.84,
+   "adx": 43.41253832151181,
+   "atr_pips": 2.5873653189593253,
+   "bar": "2026-11-30T15:00:00",
+   "chg": 0.21898812384156344,
+   "close": 729.945,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -10435,7 +10472,7 @@
      "1-hour trend disagrees"
     ]
    },
-   "rsi": 69.85930272359599,
+   "rsi": 66.85833510980424,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10845,18 +10882,18 @@
  "tg_offset": 225750261,
  "ticker": [
   {
-   "c": 0.34,
-   "p": "730.84",
+   "c": 0.22,
+   "p": "729.95",
    "s": "SPY"
   },
   {
-   "c": 0.1,
-   "p": "507.95",
+   "c": 0.07,
+   "p": "507.83",
    "s": "DIA"
   },
   {
-   "c": 0.99,
-   "p": "256.81",
+   "c": 0.66,
+   "p": "255.96",
    "s": "AMZN"
   }
  ],
