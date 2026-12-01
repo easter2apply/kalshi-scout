@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796139018.288797
+  "updated": 1796139313.967474
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8831,9 +8831,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-11-30",
- "last_deploy": 1796138422.7543309,
- "last_full_run": 1796139018.288797,
- "last_run": 1796139018.288797,
+ "last_deploy": 1796139315.4721787,
+ "last_full_run": 1796139313.967474,
+ "last_run": 1796139313.967474,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9954,9 +9954,16 @@
       255.65,
       254.68,
       255.57
+     ],
+     [
+      "10:30",
+      255.58,
+      256.11,
+      255.43,
+      256.11
      ]
     ],
-    "checked": 1796139018.288797,
+    "checked": 1796139313.967474,
     "entered": false,
     "events": [
      {
@@ -9972,7 +9979,7 @@
       "txt": "Breakout failed: price came back to the range high"
      }
     ],
-    "last": 255.575,
+    "last": 256.11,
     "orh": 257.6,
     "orl": 251.11,
     "pair": "AMZN",
@@ -10070,9 +10077,16 @@
       507.74,
       507.74,
       507.74
+     ],
+     [
+      "10:30",
+      508.26,
+      508.53,
+      508.25,
+      508.52
      ]
     ],
-    "checked": 1796139018.288797,
+    "checked": 1796139313.967474,
     "entered": false,
     "events": [
      {
@@ -10088,7 +10102,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 507.74,
+    "last": 508.52,
     "orh": 509.175,
     "orl": 507.44,
     "pair": "DIA",
@@ -10186,9 +10200,16 @@
       735.65,
       734.82,
       735.23
+     ],
+     [
+      "10:30",
+      735.3,
+      737.15,
+      735.29,
+      736.41
      ]
     ],
-    "checked": 1796139018.288797,
+    "checked": 1796139313.967474,
     "entered": false,
     "events": [
      {
@@ -10204,7 +10225,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 735.23,
+    "last": 736.41,
     "orh": 738.555,
     "orl": 734.45,
     "pair": "SPY",
