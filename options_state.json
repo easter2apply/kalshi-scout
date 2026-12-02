@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796196619.055957
+  "updated": 1796196912.46827
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8800,9 +8800,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-01",
- "last_deploy": 1796196016.5120397,
- "last_full_run": 1796196619.055957,
- "last_run": 1796196619.055957,
+ "last_deploy": 1796196913.004899,
+ "last_full_run": 1796196912.46827,
+ "last_run": 1796196912.46827,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9826,7 +9826,7 @@
     "title": "Unemployment Rate"
    }
   ],
-  "fetched": 1796175020.755775
+  "fetched": 1796196912.9664388
  },
  "old_records": [
   {
