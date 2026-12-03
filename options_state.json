@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796262014.672761
+  "updated": 1796262314.371263
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1796226044.5982714
  },
  "equity": [
-  [
-   1794910511,
-   695.0
-  ],
   [
    1794911416,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1796261420,
    695.0
+  ],
+  [
+   1796262314,
+   695.0
   ]
  ],
  "errors": [
@@ -8770,8 +8770,8 @@
  },
  "last_daily": "2026-12-02",
  "last_deploy": 1796261712.6477373,
- "last_full_run": 1796262014.672761,
- "last_run": 1796262014.672761,
+ "last_full_run": 1796262314.371263,
+ "last_run": 1796262314.371263,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9778,7 +9778,7 @@
     "title": "Unemployment Rate"
    }
   ],
-  "fetched": 1796240419.5821755
+  "fetched": 1796262314.7141912
  },
  "old_records": [
   {
