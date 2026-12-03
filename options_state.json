@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796311821.854195
+  "updated": 1796312116.548952
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -7106,36 +7106,6 @@
   {
    "kind": "event",
    "lines": [],
-   "ok": null,
-   "t": 1795532425.368716,
-   "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 497.96 \u00b7 Low 492.57 \u00b7 size $5.39\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "DIA range set: 492.57\u2013497.96",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1795532425.368907,
-   "text": "\ud83d\udccf AMZN opening range is set (9:30\u201310:00 ET)\nHigh 255.19 \u00b7 Low 250.61 \u00b7 size $4.58\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "AMZN range set: 250.61\u2013255.19",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1795532715.278851,
-   "text": "\ud83d\udc40 DIA 10:00 ET: Strong close above the range high. Waiting for the next candle to hold above and make a new high.",
-   "title": "DIA breakout watch",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
    "ok": false,
    "t": 1795533016.205497,
    "text": "\u21a9\ufe0f DIA 10:05 ET: Breakout failed: price came back to the range high. No trade, still watching.",
@@ -8119,6 +8089,36 @@
    "title": "DIA breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796312119.2307973,
+   "text": "\ud83d\udc40 SPY 10:30 ET: Strong close above the range high. Waiting for the next candle to hold above and make a new high.",
+   "title": "SPY breakout watch",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": false,
+   "t": 1796312119.23102,
+   "text": "\u21a9\ufe0f DIA 10:30 ET: Breakout failed: price came back to the range high. No trade, still watching.",
+   "title": "DIA breakout failed",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796312119.2310247,
+   "text": "\ud83d\udc40 DIA 10:30 ET: Strong close above the range high. Waiting for the next candle to hold above and make a new high.",
+   "title": "DIA breakout watch",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8769,9 +8769,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-02",
- "last_deploy": 1796311826.311477,
- "last_full_run": 1796311821.854195,
- "last_run": 1796311821.854195,
+ "last_deploy": 1796312121.9849505,
+ "last_full_run": 1796312116.548952,
+ "last_run": 1796312116.548952,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9879,12 +9879,19 @@
       257.67,
       257.05,
       257.61
+     ],
+     [
+      "10:30",
+      257.59,
+      258.17,
+      257.56,
+      258.08
      ]
     ],
-    "checked": 1796311821.854195,
+    "checked": 1796312116.548952,
     "entered": false,
     "events": [],
-    "last": 257.61,
+    "last": 258.08,
     "orh": 258.9,
     "orl": 255.185,
     "pair": "AMZN",
@@ -9980,9 +9987,16 @@
       509.89,
       509.44,
       509.89
+     ],
+     [
+      "10:30",
+      509.81,
+      510.39,
+      509.71,
+      510.34
      ]
     ],
-    "checked": 1796311821.854195,
+    "checked": 1796312116.548952,
     "entered": false,
     "events": [
      {
@@ -9990,16 +10004,30 @@
       "mins": 625,
       "t": "10:25",
       "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
+     },
+     {
+      "kind": "fail",
+      "mins": 630,
+      "t": "10:30",
+      "txt": "Breakout failed: price came back to the range high"
+     },
+     {
+      "kind": "pend",
+      "mins": 630,
+      "t": "10:30",
+      "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
      }
     ],
-    "last": 509.89,
+    "last": 510.34,
     "orh": 509.72,
     "orl": 507.59,
     "pair": "DIA",
     "phase": "pending",
     "sent": [
      "range",
-     "625:pend"
+     "625:pend",
+     "630:fail",
+     "630:pend"
     ],
     "status": "Strong close above the range high. Waiting for the next candle to hold above and make a new high",
     "trade": null
@@ -10089,20 +10117,35 @@
       736.29,
       735.28,
       736.18
+     ],
+     [
+      "10:30",
+      736.13,
+      737.22,
+      735.98,
+      736.9
      ]
     ],
-    "checked": 1796311821.854195,
+    "checked": 1796312116.548952,
     "entered": false,
-    "events": [],
-    "last": 736.185,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 630,
+      "t": "10:30",
+      "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
+     }
+    ],
+    "last": 736.905,
     "orh": 736.32,
     "orl": 733.0,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "630:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close above the range high. Waiting for the next candle to hold above and make a new high",
     "trade": null
    }
   }
