@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796401219.408359
+  "updated": 1796401521.629962
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -7104,47 +7104,6 @@
  ],
  "feed": [
   {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "Clean read: Opening range is $6.02 (0.83% of the price).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Not on my watch: Paused (drawdown over 35%).",
-     "vote": false,
-     "who": "Risk"
-    },
-    {
-     "say": "Feel that push? Strong green 5-min close outside the range, then the next candle held and made a new high.",
-     "vote": true,
-     "who": "Momentum"
-    },
-    {
-     "say": "Timing's right. Entry at 11:45 ET, inside the 10:00\u201312:00 window.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "...fine. Stop $1.74 away, target 1.5\u00d7 that. I'll allow it.",
-     "vote": true,
-     "who": "Doubt"
-    },
-    {
-     "say": "Sources say we're clear: No headlines today; StockTwits 6 bullish / 5 bearish.",
-     "vote": true,
-     "who": "The Reporter"
-    }
-   ],
-   "ok": false,
-   "t": 1795798218.0411916,
-   "text": null,
-   "title": "SPY CALL (opening range breakout)",
-   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on SPY's levels.",
-   "who": null
-  },
-  {
    "kind": "event",
    "lines": [],
    "ok": true,
@@ -8150,6 +8109,16 @@
    "title": "AMZN ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796401525.1912162,
+   "text": "\ud83d\udc40 DIA 11:20 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "DIA breakout watch",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8800,9 +8769,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-03",
- "last_deploy": 1796401226.7300828,
- "last_full_run": 1796401219.408359,
- "last_run": 1796401219.408359,
+ "last_deploy": 1796401526.2208717,
+ "last_full_run": 1796401521.629962,
+ "last_run": 1796401521.629962,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9980,9 +9949,16 @@
       254.58,
       254.15,
       254.38
+     ],
+     [
+      "11:20",
+      254.38,
+      254.61,
+      254.16,
+      254.55
      ]
     ],
-    "checked": 1796401219.408359,
+    "checked": 1796401521.629962,
     "entered": true,
     "events": [
      {
@@ -10016,7 +9992,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 254.38,
+    "last": 254.55,
     "orh": 259.41,
     "orl": 254.44,
     "pair": "AMZN",
@@ -10200,20 +10176,35 @@
       511.5,
       510.99,
       510.99
+     ],
+     [
+      "11:20",
+      510.87,
+      510.87,
+      510.82,
+      510.83
      ]
     ],
-    "checked": 1796401219.408359,
+    "checked": 1796401521.629962,
     "entered": false,
-    "events": [],
-    "last": 510.99,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 680,
+      "t": "11:20",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 510.83,
     "orh": 513.535,
     "orl": 510.88,
     "pair": "DIA",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "680:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    },
    "SPY": {
@@ -10371,9 +10362,16 @@
       731.34,
       730.55,
       731.03
+     ],
+     [
+      "11:20",
+      730.95,
+      731.41,
+      730.59,
+      730.97
      ]
     ],
-    "checked": 1796401219.408359,
+    "checked": 1796401521.629962,
     "entered": true,
     "events": [
      {
@@ -10407,7 +10405,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 731.03,
+    "last": 730.97,
     "orh": 736.15,
     "orl": 730.555,
     "pair": "SPY",
