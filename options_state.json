@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796592616.126921
+  "updated": 1796592913.016604
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8770,8 +8770,8 @@
  },
  "last_daily": "2026-12-06",
  "last_deploy": 1796592312.110951,
- "last_full_run": 1796592616.126921,
- "last_run": 1796592616.126921,
+ "last_full_run": 1796592913.016604,
+ "last_run": 1796592913.016604,
  "last_vote": {
   "approved": false,
   "ask": 0,
