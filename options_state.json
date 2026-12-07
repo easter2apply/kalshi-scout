@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796659224.694303
+  "updated": 1796659513.152658
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1003,8 +1003,8 @@
    "benched": 0,
    "news": 0,
    "opened": 0,
-   "rejected": 1,
-   "setups": 1,
+   "rejected": 2,
+   "setups": 2,
    "start_nav": 695.0
   }
  },
@@ -7106,16 +7106,6 @@
   {
    "kind": "event",
    "lines": [],
-   "ok": null,
-   "t": 1796058316.0947504,
-   "text": "\ud83d\ude34 AMZN: No setup by 12:00 ET. Done for the day.",
-   "title": "AMZN: no setup today",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
    "ok": false,
    "t": 1796061015.7463007,
    "text": "\ud83d\uded1 DIA ORB signal finished on DIA: stop on DIA (-1.0R). No option was held (signal only).",
@@ -8119,6 +8109,47 @@
    "title": "SPY breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "The data says go. Opening range is $3.43 (0.48% of the price).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Hard no. Paused (drawdown over 35%).",
+     "vote": false,
+     "who": "Risk"
+    },
+    {
+     "say": "It's moving our way. Strong red 5-min close outside the range, then the next candle held and made a new low.",
+     "vote": true,
+     "who": "Momentum"
+    },
+    {
+     "say": "Clock agrees: Entry at 11:00 ET, inside the 10:00\u201312:00 window.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Begrudgingly yes: Stop $1.43 away, target 1.5\u00d7 that.",
+     "vote": true,
+     "who": "Doubt"
+    },
+    {
+     "say": "Nothing in the press to scare me. No headlines today; StockTwits 2 bullish / 7 bearish.",
+     "vote": true,
+     "who": "The Reporter"
+    }
+   ],
+   "ok": false,
+   "t": 1796659517.205456,
+   "text": null,
+   "title": "SPY PUT (opening range breakout)",
+   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on SPY's levels.",
+   "who": null
   }
  ],
  "history": [
@@ -8770,44 +8801,48 @@
  },
  "last_daily": "2026-12-06",
  "last_deploy": 1796659229.7547297,
- "last_full_run": 1796659224.694303,
- "last_run": 1796659224.694303,
+ "last_full_run": 1796659513.152658,
+ "last_run": 1796659513.152658,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    508.635,
-    507.98,
-    507.74,
-    507.82,
-    508.38,
-    508.16,
-    507.89,
-    507.005,
-    507.17,
-    506.88,
-    507.15,
-    507.105,
-    506.925,
-    506.36,
-    506.13
+    724.29,
+    722.845,
+    722.895,
+    723.16,
+    724.44,
+    723.495,
+    723.25,
+    723.25,
+    722.865,
+    723.15,
+    724.06,
+    723.69,
+    723.49,
+    723.62,
+    722.79,
+    721.91,
+    722.64,
+    721.7,
+    721.63
    ],
-   "entry": 506.13,
+   "entry": 721.63,
    "prec": 2,
-   "sl": 506.5,
+   "sl": 723.06,
    "tf": "5m",
-   "tp": 505.575
+   "tp": 719.4850000000001
   },
-  "detail": "DIA $506.13 \u00b7 stock stop 506.50 \u00b7 target 505.57",
+  "detail": "SPY $721.63 \u00b7 stock stop 723.06 \u00b7 target 719.49",
   "edge": 0,
-  "label": "DIA PUT (opening range breakout)",
+  "label": "SPY PUT (opening range breakout)",
   "side": "PUT",
   "url": "https://app.alpaca.markets/",
   "votes": {
    "Doubt": [
     true,
-    "stop $0.37 away, target 1.5\u00d7 that"
+    "stop $1.43 away, target 1.5\u00d7 that"
    ],
    "Momentum": [
     true,
@@ -8819,18 +8854,18 @@
    ],
    "The Quant": [
     true,
-    "opening range is $1.83 (0.36% of the price)"
+    "opening range is $3.43 (0.48% of the price)"
    ],
    "The Reporter": [
     true,
-    "no headlines today; StockTwits 1 bullish / 3 bearish"
+    "no headlines today; StockTwits 2 bullish / 7 bearish"
    ],
    "Time": [
     true,
-    "entry at 10:40 ET, inside the 10:00\u201312:00 window"
+    "entry at 11:00 ET, inside the 10:00\u201312:00 window"
    ]
   },
-  "when": 1796658323.559864
+  "when": 1796659513.152658
  },
  "last_weekly": "2026-12-04",
  "lb_done": {
@@ -9989,12 +10024,19 @@
       256.36,
       255.63,
       255.63
+     ],
+     [
+      "11:00",
+      255.64,
+      255.76,
+      255.32,
+      255.61
      ]
     ],
-    "checked": 1796659224.694303,
+    "checked": 1796659513.152658,
     "entered": false,
     "events": [],
-    "last": 255.63,
+    "last": 255.61,
     "orh": 257.82,
     "orl": 254.72,
     "pair": "AMZN",
@@ -10125,9 +10167,16 @@
       505.62,
       505.5,
       505.62
+     ],
+     [
+      "11:00",
+      505.32,
+      505.5,
+      505.29,
+      505.5
      ]
     ],
-    "checked": 1796659224.694303,
+    "checked": 1796659513.152658,
     "entered": true,
     "events": [
      {
@@ -10155,7 +10204,7 @@
       "txt": "Target hit: +1.5R"
      }
     ],
-    "last": 505.62,
+    "last": 505.495,
     "orh": 509.185,
     "orl": 507.355,
     "pair": "DIA",
@@ -10310,29 +10359,56 @@
       723.06,
       721.67,
       721.7
+     ],
+     [
+      "11:00",
+      721.5,
+      721.8,
+      721.0,
+      721.63
      ]
     ],
-    "checked": 1796659224.694303,
-    "entered": false,
+    "checked": 1796659513.152658,
+    "entered": true,
     "events": [
      {
       "kind": "pend",
       "mins": 655,
       "t": "10:55",
       "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     },
+     {
+      "kind": "entry",
+      "mins": 660,
+      "t": "11:00",
+      "txt": "SHORT at 721.63, stop 723.06, target 719.49"
      }
     ],
-    "last": 721.7,
+    "last": 721.63,
     "orh": 725.62,
     "orl": 722.19,
     "pair": "SPY",
-    "phase": "pending",
+    "paper_only": true,
+    "phase": "short",
     "sent": [
      "range",
      "655:pend"
     ],
-    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
-    "trade": null
+    "status": "SHORT trade open",
+    "trade": {
+     "be": false,
+     "dir": -1,
+     "entry": 721.63,
+     "entry_label": "11:00",
+     "entry_mins": 660,
+     "entry_t": "2026-12-07T16:00:00",
+     "exit_mins": null,
+     "one_r": 1.42999999999995,
+     "result": null,
+     "stop": 723.06,
+     "stop0": 723.06,
+     "target": 719.4850000000001
+    }
    }
   }
  },
