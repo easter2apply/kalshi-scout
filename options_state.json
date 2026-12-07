@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796658014.826281
+  "updated": 1796658323.559864
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1003,8 +1003,8 @@
    "benched": 0,
    "news": 0,
    "opened": 0,
-   "rejected": 0,
-   "setups": 0,
+   "rejected": 1,
+   "setups": 1,
    "start_nav": 695.0
   }
  },
@@ -7106,16 +7106,6 @@
   {
    "kind": "event",
    "lines": [],
-   "ok": false,
-   "t": 1796052047.7900848,
-   "text": "\u21a9\ufe0f DIA 10:15 ET: Breakdown failed: price came back to the range low. No trade, still watching.",
-   "title": "DIA breakout failed",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
    "ok": null,
    "t": 1796056218.9895606,
    "text": "\ud83d\udc40 DIA 11:25 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
@@ -8119,6 +8109,47 @@
    "title": "DIA breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "Numbers check out: Opening range is $1.83 (0.36% of the price).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Blocked. Paused (drawdown over 35%).",
+     "vote": false,
+     "who": "Risk"
+    },
+    {
+     "say": "Engine's running: Strong red 5-min close outside the range, then the next candle held and made a new low.",
+     "vote": true,
+     "who": "Momentum"
+    },
+    {
+     "say": "Good window. Entry at 10:40 ET, inside the 10:00\u201312:00 window.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Hm. Stop $0.37 away, target 1.5\u00d7 that. I can't argue.",
+     "vote": true,
+     "who": "Doubt"
+    },
+    {
+     "say": "Checked the wires: No headlines today; StockTwits 1 bullish / 3 bearish.",
+     "vote": true,
+     "who": "The Reporter"
+    }
+   ],
+   "ok": false,
+   "t": 1796658327.1744485,
+   "text": null,
+   "title": "DIA PUT (opening range breakout)",
+   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on DIA's levels.",
+   "who": null
   }
  ],
  "history": [
@@ -8770,41 +8801,44 @@
  },
  "last_daily": "2026-12-06",
  "last_deploy": 1796658018.512091,
- "last_full_run": 1796658014.826281,
- "last_run": 1796658014.826281,
+ "last_full_run": 1796658323.559864,
+ "last_run": 1796658323.559864,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    259.065,
-    257.34,
-    257.665,
-    255.4,
-    256.21,
-    254.99,
-    254.62,
-    253.62,
-    254.66,
-    254.145,
-    253.21,
-    252.85
+    508.635,
+    507.98,
+    507.74,
+    507.82,
+    508.38,
+    508.16,
+    507.89,
+    507.005,
+    507.17,
+    506.88,
+    507.15,
+    507.105,
+    506.925,
+    506.36,
+    506.13
    ],
-   "entry": 252.85,
+   "entry": 506.13,
    "prec": 2,
-   "sl": 254.31,
+   "sl": 506.5,
    "tf": "5m",
-   "tp": 250.65999999999997
+   "tp": 505.575
   },
-  "detail": "AMZN $252.85 \u00b7 stock stop 254.31 \u00b7 target 250.66",
+  "detail": "DIA $506.13 \u00b7 stock stop 506.50 \u00b7 target 505.57",
   "edge": 0,
-  "label": "AMZN PUT (opening range breakout)",
+  "label": "DIA PUT (opening range breakout)",
   "side": "PUT",
   "url": "https://app.alpaca.markets/",
   "votes": {
    "Doubt": [
     true,
-    "stop $1.46 away, target 1.5\u00d7 that"
+    "stop $0.37 away, target 1.5\u00d7 that"
    ],
    "Momentum": [
     true,
@@ -8816,18 +8850,18 @@
    ],
    "The Quant": [
     true,
-    "opening range is $4.97 (1.97% of the price)"
+    "opening range is $1.83 (0.36% of the price)"
    ],
    "The Reporter": [
-    false,
-    "StockTwits crowd is 9 to 3 bullish"
+    true,
+    "no headlines today; StockTwits 1 bullish / 3 bearish"
    ],
    "Time": [
     true,
-    "entry at 10:25 ET, inside the 10:00\u201312:00 window"
+    "entry at 10:40 ET, inside the 10:00\u201312:00 window"
    ]
   },
-  "when": 1796398221.377803
+  "when": 1796658323.559864
  },
  "last_weekly": "2026-12-04",
  "lb_done": {
@@ -9958,12 +9992,19 @@
       256.86,
       256.31,
       256.55
+     ],
+     [
+      "10:40",
+      256.56,
+      256.57,
+      255.96,
+      256.49
      ]
     ],
-    "checked": 1796658014.826281,
+    "checked": 1796658323.559864,
     "entered": false,
     "events": [],
-    "last": 256.55,
+    "last": 256.485,
     "orh": 257.82,
     "orl": 254.72,
     "pair": "AMZN",
@@ -10073,29 +10114,56 @@
       506.5,
       506.36,
       506.36
+     ],
+     [
+      "10:40",
+      506.13,
+      506.13,
+      506.13,
+      506.13
      ]
     ],
-    "checked": 1796658014.826281,
-    "entered": false,
+    "checked": 1796658323.559864,
+    "entered": true,
     "events": [
      {
       "kind": "pend",
       "mins": 635,
       "t": "10:35",
       "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     },
+     {
+      "kind": "entry",
+      "mins": 640,
+      "t": "10:40",
+      "txt": "SHORT at 506.13, stop 506.50, target 505.57"
      }
     ],
-    "last": 506.36,
+    "last": 506.13,
     "orh": 509.185,
     "orl": 507.355,
     "pair": "DIA",
-    "phase": "pending",
+    "paper_only": true,
+    "phase": "short",
     "sent": [
      "range",
      "635:pend"
     ],
-    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
-    "trade": null
+    "status": "SHORT trade open",
+    "trade": {
+     "be": false,
+     "dir": -1,
+     "entry": 506.13,
+     "entry_label": "10:40",
+     "entry_mins": 640,
+     "entry_t": "2026-12-07T15:40:00",
+     "exit_mins": null,
+     "one_r": 0.37000000000000455,
+     "result": null,
+     "stop": 506.5,
+     "stop0": 506.5,
+     "target": 505.575
+    }
    },
    "SPY": {
     "candles": [
@@ -10196,12 +10264,19 @@
       723.94,
       723.14,
       723.62
+     ],
+     [
+      "10:40",
+      723.55,
+      723.55,
+      722.45,
+      722.79
      ]
     ],
-    "checked": 1796658014.826281,
+    "checked": 1796658323.559864,
     "entered": false,
     "events": [],
-    "last": 723.62,
+    "last": 722.79,
     "orh": 725.62,
     "orl": 722.19,
     "pair": "SPY",
@@ -10268,11 +10343,11 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 25.961022345118177,
-   "atr_pips": 1.3307697843138404,
-   "bar": "2026-12-07T15:15:00",
-   "chg": 0.7920286152273948,
-   "close": 256.425,
+   "adx": 26.237551400380596,
+   "atr_pips": 1.3164290836797043,
+   "bar": "2026-12-07T15:30:00",
+   "chg": 0.8156125938445884,
+   "close": 256.485,
    "h4_trend": 1,
    "prec": 2,
    "ready": {
@@ -10287,18 +10362,18 @@
      "MACD against us (down)"
     ]
    },
-   "rsi": 59.09419252652192,
+   "rsi": 59.40551847684319,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": -1
   },
   "DIA": {
-   "adx": 31.863363069748267,
-   "atr_pips": 0.7742236552422407,
-   "bar": "2026-12-07T15:15:00",
-   "chg": -0.1722508760187409,
-   "close": 507.105,
+   "adx": 32.38496862242855,
+   "atr_pips": 0.7885648201097367,
+   "bar": "2026-12-07T15:30:00",
+   "chg": -0.3641875664396281,
+   "close": 506.13,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -10312,7 +10387,7 @@
      "a pullback to the trend line or a fresh crossover"
     ]
    },
-   "rsi": 32.70792986610692,
+   "rsi": 27.6705627645062,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10474,11 +10549,11 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 48.338038685245785,
-   "atr_pips": 1.9231584819596261,
-   "bar": "2026-12-07T15:15:00",
-   "chg": -0.6138760711931326,
-   "close": 723.69,
+   "adx": 49.34004768096252,
+   "atr_pips": 1.9015042981193555,
+   "bar": "2026-12-07T15:30:00",
+   "chg": -0.7374752801582076,
+   "close": 722.79,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -10492,7 +10567,7 @@
      "a pullback to the trend line or a fresh crossover"
     ]
    },
-   "rsi": 31.41860703038614,
+   "rsi": 29.427115054850745,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10902,18 +10977,18 @@
  "tg_offset": 225750261,
  "ticker": [
   {
-   "c": -0.61,
-   "p": "723.69",
+   "c": -0.74,
+   "p": "722.79",
    "s": "SPY"
   },
   {
-   "c": -0.17,
-   "p": "507.11",
+   "c": -0.36,
+   "p": "506.13",
    "s": "DIA"
   },
   {
-   "c": 0.79,
-   "p": "256.43",
+   "c": 0.82,
+   "p": "256.49",
    "s": "AMZN"
   }
  ],
