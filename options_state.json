@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1796835621.691499
+  "updated": 1796835913.516799
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1796835048.3360786
  },
  "equity": [
-  [
-   1795482914,
-   695.0
-  ],
   [
    1795483817,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1796835022,
    695.0
+  ],
+  [
+   1796835914,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,26 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1796223624.8286958,
-   "text": "\ud83d\udccf SPY opening range is set (9:30\u201310:00 ET)\nHigh 741.24 \u00b7 Low 736.77 \u00b7 size $4.47\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "SPY range set: 736.77\u2013741.24",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1796223624.8288708,
-   "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 514.12 \u00b7 Low 510.19 \u00b7 size $3.93\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "DIA range set: 510.19\u2013514.12",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8212,6 +8192,26 @@
    "title": "AMZN ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796835917.211228,
+   "text": "\ud83d\ude34 SPY: No setup by 12:00 ET. Done for the day.",
+   "title": "SPY: no setup today",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1796835917.211439,
+   "text": "\ud83d\ude34 DIA: No setup by 12:00 ET. Done for the day.",
+   "title": "DIA: no setup today",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8862,9 +8862,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-08",
- "last_deploy": 1796835049.5085354,
- "last_full_run": 1796835621.691499,
- "last_run": 1796835621.691499,
+ "last_deploy": 1796835919.3312845,
+ "last_full_run": 1796835913.516799,
+ "last_run": 1796835913.516799,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10164,9 +10164,16 @@
       259.0,
       258.17,
       258.2
+     ],
+     [
+      "12:00",
+      258.19,
+      258.57,
+      258.19,
+      258.53
      ]
     ],
-    "checked": 1796835621.691499,
+    "checked": 1796835913.516799,
     "entered": true,
     "events": [
      {
@@ -10188,7 +10195,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 258.2,
+    "last": 258.53,
     "orh": 260.71,
     "orl": 258.865,
     "pair": "AMZN",
@@ -10398,20 +10405,35 @@
       506.82,
       506.4,
       506.4
+     ],
+     [
+      "12:00",
+      506.38,
+      506.38,
+      506.38,
+      506.38
      ]
     ],
-    "checked": 1796835621.691499,
+    "checked": 1796835913.516799,
     "entered": false,
-    "events": [],
-    "last": 506.405,
+    "events": [
+     {
+      "kind": "none",
+      "mins": 720,
+      "t": "12:00",
+      "txt": "No setup by 12:00 ET. Done for the day"
+     }
+    ],
+    "last": 506.38,
     "orh": 509.865,
     "orl": 506.0,
     "pair": "DIA",
-    "phase": "wait",
+    "phase": "none",
     "sent": [
-     "range"
+     "range",
+     "720:none"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "No setup today",
     "trade": null
    },
    "SPY": {
@@ -10625,9 +10647,16 @@
       723.67,
       722.52,
       722.6
+     ],
+     [
+      "12:00",
+      722.81,
+      723.02,
+      722.54,
+      722.93
      ]
     ],
-    "checked": 1796835621.691499,
+    "checked": 1796835913.516799,
     "entered": false,
     "events": [
      {
@@ -10641,19 +10670,26 @@
       "mins": 610,
       "t": "10:10",
       "txt": "Breakout failed: price came back to the range high"
+     },
+     {
+      "kind": "none",
+      "mins": 720,
+      "t": "12:00",
+      "txt": "No setup by 12:00 ET. Done for the day"
      }
     ],
-    "last": 722.6,
+    "last": 722.93,
     "orh": 727.39,
     "orl": 722.02,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "none",
     "sent": [
      "range",
      "605:pend",
-     "610:fail"
+     "610:fail",
+     "720:none"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "No setup today",
     "trade": null
    }
   }
