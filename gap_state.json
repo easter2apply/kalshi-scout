@@ -1,6 +1,6 @@
 {
  "account": {
-  "nav": 1051.0
+  "nav": 999.0
  },
  "closed": [
   {
@@ -123,6 +123,23 @@
    "qty0": 1,
    "sl": 1.4,
    "sym": "IWM261127P00273000",
+   "tp": null,
+   "why": "stop"
+  },
+  {
+   "closed": "2026-12-10T15:25:20",
+   "dir": 1,
+   "entry": 2.35,
+   "exit": 0.99,
+   "gap": -0.99,
+   "opened": "2026-12-10T15:00:28",
+   "peak": 2.35,
+   "pl": -136.0,
+   "price": 0.97,
+   "qty": 1,
+   "qty0": 1,
+   "sl": 1.41,
+   "sym": "IWM261210C00267000",
    "tp": null,
    "why": "stop"
   }
@@ -406,7 +423,7 @@
    "prev_close": 272.47
   }
  },
- "last_run": 1796916023.042435,
+ "last_run": 1796916323.540972,
  "live": {
   "bars": [
    [
@@ -506,28 +523,10 @@
   ]
  },
  "record": {
-  "losses": 5,
-  "pl": 135.0,
+  "losses": 6,
+  "pl": -1.0,
   "wins": 2
  },
- "trade": {
-  "dir": 1,
-  "entry": 2.35,
-  "gap": -0.99,
-  "opened": "2026-12-10T15:00:28",
-  "peak": 2.35,
-  "price": 1.51,
-  "qty": 1,
-  "qty0": 1,
-  "sl": 1.41,
-  "sym": "IWM261210C00267000",
-  "tp": null
- },
- "trades": {
-  "open": {
-   "dir": 1,
-   "pair": "IWM",
-   "upl": -84.0
-  }
- }
+ "trade": null,
+ "trades": {}
 }
