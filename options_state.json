@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797003913.988289
+  "updated": 1797004216.172051
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1796965538.7394698
  },
  "equity": [
-  [
-   1795652712,
-   695.0
-  ],
   [
    1795653614,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1797003314,
    695.0
+  ],
+  [
+   1797004216,
+   695.0
   ]
  ],
  "errors": [
@@ -8894,8 +8894,8 @@
  },
  "last_daily": "2026-12-10",
  "last_deploy": 1797003620.6714296,
- "last_full_run": 1797003913.988289,
- "last_run": 1797003913.988289,
+ "last_full_run": 1797004216.172051,
+ "last_run": 1797004216.172051,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10091,9 +10091,16 @@
       254.78,
       254.22,
       254.53
+     ],
+     [
+      "10:45",
+      254.54,
+      255.05,
+      254.54,
+      254.84
      ]
     ],
-    "checked": 1797003913.988289,
+    "checked": 1797004216.172051,
     "entered": true,
     "events": [
      {
@@ -10109,7 +10116,7 @@
       "txt": "LONG at 254.62, stop 253.57, target 256.21"
      }
     ],
-    "last": 254.535,
+    "last": 254.835,
     "orh": 253.92,
     "orl": 250.82,
     "pair": "AMZN",
@@ -10241,9 +10248,16 @@
       493.86,
       493.33,
       493.33
+     ],
+     [
+      "10:45",
+      493.79,
+      493.79,
+      493.77,
+      493.77
      ]
     ],
-    "checked": 1797003913.988289,
+    "checked": 1797004216.172051,
     "entered": false,
     "events": [
      {
@@ -10253,7 +10267,7 @@
       "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
      }
     ],
-    "last": 493.33,
+    "last": 493.775,
     "orh": 492.83,
     "orl": 490.83,
     "pair": "DIA",
@@ -10371,9 +10385,16 @@
       707.34,
       706.02,
       706.42
+     ],
+     [
+      "10:45",
+      706.63,
+      707.21,
+      706.43,
+      706.46
      ]
     ],
-    "checked": 1797003913.988289,
+    "checked": 1797004216.172051,
     "entered": false,
     "events": [
      {
@@ -10389,7 +10410,7 @@
       "txt": "Breakout failed: price came back to the range high"
      }
     ],
-    "last": 706.42,
+    "last": 706.46,
     "orh": 706.185,
     "orl": 702.12,
     "pair": "SPY",
