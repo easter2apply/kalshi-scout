@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797023414.675684
+  "updated": 1797023716.242847
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-11",
- "last_deploy": 1797022824.9147925,
- "last_full_run": 1797023414.675684,
- "last_run": 1797023414.675684,
+ "last_deploy": 1797023717.1874397,
+ "last_full_run": 1797023716.242847,
+ "last_run": 1797023716.242847,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10035,7 +10035,7 @@
     "title": "GDP m/m"
    }
   ],
-  "fetched": 1797001816.087092
+  "fetched": 1797023717.1595345
  },
  "old_records": [
   {
