@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797022512.007097
+  "updated": 1797022822.632301
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8954,10 +8954,10 @@
   "SPY:M15": "2026-10-15T16:45:00",
   "SPY:ORB": "2026-10-15T14:30:00"
  },
- "last_daily": "2026-12-10",
- "last_deploy": 1797021917.674398,
- "last_full_run": 1797022512.007097,
- "last_run": 1797022512.007097,
+ "last_daily": "2026-12-11",
+ "last_deploy": 1797022824.9147925,
+ "last_full_run": 1797022822.632301,
+ "last_run": 1797022822.632301,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9021,7 +9021,7 @@
   },
   "when": 1797004823.515898
  },
- "last_weekly": "2026-12-04",
+ "last_weekly": "2026-12-11",
  "lb_done": {
   "AAPL": "2026-10-15",
   "AMD": "2026-10-14",
