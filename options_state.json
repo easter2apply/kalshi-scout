@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797006015.105743
+  "updated": 1797006311.848276
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -7107,16 +7107,6 @@
    "kind": "event",
    "lines": [],
    "ok": null,
-   "t": 1796396438.311059,
-   "text": "\ud83d\udccf SPY opening range is set (9:30\u201310:00 ET)\nHigh 736.15 \u00b7 Low 730.55 \u00b7 size $5.60\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "SPY range set: 730.55\u2013736.15",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
    "t": 1796396438.3112063,
    "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 513.53 \u00b7 Low 510.88 \u00b7 size $2.65\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
    "title": "DIA range set: 510.88\u2013513.53",
@@ -8305,6 +8295,16 @@
    "title": "AMZN ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": true,
+   "t": 1797006313.367672,
+   "text": "\ud83d\udd12 SPY 11:20 ET: 1R reached. Stop moves to breakeven at 707.96 (SPY level). The trade can't lose on SPY's move now.",
+   "title": "SPY stop to breakeven",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-10",
- "last_deploy": 1797005418.436923,
- "last_full_run": 1797006015.105743,
- "last_run": 1797006015.105743,
+ "last_deploy": 1797006314.2166615,
+ "last_full_run": 1797006311.848276,
+ "last_run": 1797006311.848276,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10206,9 +10206,16 @@
       254.87,
       254.34,
       254.84
+     ],
+     [
+      "11:20",
+      254.8,
+      255.07,
+      254.48,
+      254.89
      ]
     ],
-    "checked": 1797006015.105743,
+    "checked": 1797006311.848276,
     "entered": true,
     "events": [
      {
@@ -10236,7 +10243,7 @@
       "txt": "Stopped at breakeven: 0R"
      }
     ],
-    "last": 254.835,
+    "last": 254.89,
     "orh": 253.92,
     "orl": 250.82,
     "pair": "AMZN",
@@ -10412,9 +10419,16 @@
       494.19,
       493.57,
       494.19
+     ],
+     [
+      "11:20",
+      493.98,
+      494.26,
+      493.98,
+      494.26
      ]
     ],
-    "checked": 1797006015.105743,
+    "checked": 1797006311.848276,
     "entered": true,
     "events": [
      {
@@ -10430,7 +10444,7 @@
       "txt": "LONG at 493.97, stop 492.98, target 495.46"
      }
     ],
-    "last": 494.19,
+    "last": 494.26,
     "orh": 492.83,
     "orl": 490.83,
     "pair": "DIA",
@@ -10611,9 +10625,16 @@
       709.03,
       707.74,
       708.73
+     ],
+     [
+      "11:20",
+      708.78,
+      710.2,
+      708.64,
+      709.72
      ]
     ],
-    "checked": 1797006015.105743,
+    "checked": 1797006311.848276,
     "entered": true,
     "events": [
      {
@@ -10639,9 +10660,15 @@
       "mins": 655,
       "t": "10:55",
       "txt": "LONG at 707.96, stop 706.39, target 710.32"
+     },
+     {
+      "kind": "be",
+      "mins": 680,
+      "t": "11:20",
+      "txt": "1R reached. Stop moves to breakeven at 707.96"
      }
     ],
-    "last": 708.73,
+    "last": 709.72,
     "orh": 706.185,
     "orl": 702.12,
     "pair": "SPY",
@@ -10651,11 +10678,12 @@
      "range",
      "630:pend",
      "635:fail",
-     "650:pend"
+     "650:pend",
+     "680:be"
     ],
-    "status": "LONG trade open",
+    "status": "LONG trade open, stop at breakeven",
     "trade": {
-     "be": false,
+     "be": true,
      "dir": 1,
      "entry": 707.96,
      "entry_label": "10:55",
@@ -10664,7 +10692,7 @@
      "exit_mins": null,
      "one_r": 1.57000000000005,
      "result": null,
-     "stop": 706.39,
+     "stop": 707.96,
      "stop0": 706.39,
      "target": 710.315
     }
