@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797001815.328316
+  "updated": 1797002115.708647
  },
  "alpaca_alerted": 1794820214.199567,
  "bot_username": "eJaaySignals_bot",
@@ -8924,9 +8924,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-10",
- "last_deploy": 1797001230.52301,
- "last_full_run": 1797001815.328316,
- "last_run": 1797001815.328316,
+ "last_deploy": 1797002120.159852,
+ "last_full_run": 1797002115.708647,
+ "last_run": 1797002115.708647,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10073,9 +10073,16 @@
       251.94,
       251.43,
       251.94
+     ],
+     [
+      "10:10",
+      251.89,
+      252.61,
+      251.56,
+      251.94
      ]
     ],
-    "checked": 1797001815.328316,
+    "checked": 1797002115.708647,
     "entered": false,
     "events": [],
     "last": 251.94,
@@ -10146,12 +10153,19 @@
       491.77,
       491.56,
       491.57
+     ],
+     [
+      "10:10",
+      491.73,
+      492.05,
+      491.73,
+      492.05
      ]
     ],
-    "checked": 1797001815.328316,
+    "checked": 1797002115.708647,
     "entered": false,
     "events": [],
-    "last": 491.57,
+    "last": 492.045,
     "orh": 492.83,
     "orl": 490.83,
     "pair": "DIA",
@@ -10219,12 +10233,19 @@
       703.93,
       702.8,
       703.93
+     ],
+     [
+      "10:10",
+      703.62,
+      705.12,
+      703.18,
+      704.11
      ]
     ],
-    "checked": 1797001815.328316,
+    "checked": 1797002115.708647,
     "entered": false,
     "events": [],
-    "last": 703.93,
+    "last": 704.11,
     "orh": 706.185,
     "orl": 702.12,
     "pair": "SPY",
@@ -10291,50 +10312,52 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 44.9355948388184,
-   "atr_pips": 1.2972642198299178,
-   "bar": "2026-12-11T14:45:00",
-   "chg": 0.4402289190378974,
-   "close": 250.97,
+   "adx": 42.96665828540409,
+   "atr_pips": 1.3446024867956203,
+   "bar": "2026-12-11T15:00:00",
+   "chg": 0.8284307840076813,
+   "close": 251.94,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 5,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
+     "a pullback to the trend line or a fresh crossover",
      "MACD against us (down)"
     ]
    },
-   "rsi": 45.60444722649342,
-   "setup": "pullback 15m",
+   "rsi": 50.9453363278781,
+   "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": -1
   },
   "DIA": {
-   "adx": 42.548292442340426,
-   "atr_pips": 1.133168757860189,
-   "bar": "2026-12-11T14:45:00",
-   "chg": -0.07321388623374687,
-   "close": 491.35,
+   "adx": 42.93521787006414,
+   "atr_pips": 1.1093709873740287,
+   "bar": "2026-12-11T15:00:00",
+   "chg": 0.06812958857864115,
+   "close": 492.045,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 5,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover"
+     "a pullback to the trend line or a fresh crossover",
+     "MACD against us (down)"
     ]
    },
-   "rsi": 27.8588357825667,
+   "rsi": 33.01799444927447,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10496,25 +10519,26 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 48.474028261134485,
-   "atr_pips": 2.233706986014725,
-   "bar": "2026-12-11T14:45:00",
-   "chg": -0.1563677200164929,
-   "close": 702.37,
+   "adx": 48.00902303892572,
+   "atr_pips": 2.306656484647179,
+   "bar": "2026-12-11T15:00:00",
+   "chg": 0.09097758255504661,
+   "close": 704.11,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 5,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover"
+     "a pullback to the trend line or a fresh crossover",
+     "MACD against us (down)"
     ]
    },
-   "rsi": 27.778992331114296,
+   "rsi": 35.67614902598076,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10924,18 +10948,18 @@
  "tg_offset": 225750261,
  "ticker": [
   {
-   "c": -0.16,
-   "p": "702.37",
+   "c": 0.09,
+   "p": "704.11",
    "s": "SPY"
   },
   {
-   "c": -0.07,
-   "p": "491.35",
+   "c": 0.07,
+   "p": "492.05",
    "s": "DIA"
   },
   {
-   "c": 0.44,
-   "p": "250.97",
+   "c": 0.83,
+   "p": "251.94",
    "s": "AMZN"
   }
  ],
