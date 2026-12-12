@@ -10,7 +10,7 @@
  "alpaca_alerted": 1797102623.481264,
  "alpaca_error": {
   "keys": false,
-  "t": 1797109518.807194,
+  "t": 1797109815.01452,
   "text": "<urlopen error timed out>"
  },
  "bot_username": "eJaaySignals_bot",
@@ -7027,14 +7027,6 @@
  ],
  "errors": [
   {
-   "t": 1797106974.2409523,
-   "text": "Clock unavailable (<urlopen error timed out>)"
-  },
-  {
-   "t": 1797106974.2409575,
-   "text": "ALPACA: couldn't open the account (<urlopen error timed out>)"
-  },
-  {
    "t": 1797107267.643117,
    "text": "Clock unavailable (<urlopen error timed out>)"
   },
@@ -7104,6 +7096,14 @@
   },
   {
    "t": 1797109675.0329356,
+   "text": "ALPACA: couldn't open the account (<urlopen error timed out>)"
+  },
+  {
+   "t": 1797109971.816632,
+   "text": "Clock unavailable (<urlopen error timed out>)"
+  },
+  {
+   "t": 1797109971.8166387,
    "text": "ALPACA: couldn't open the account (<urlopen error timed out>)"
   }
  ],
@@ -8960,9 +8960,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-11",
- "last_deploy": 1797109069.2914243,
- "last_full_run": 1797109518.807194,
- "last_run": 1797109518.807194,
+ "last_deploy": 1797109971.8422353,
+ "last_full_run": 1797109815.01452,
+ "last_run": 1797109815.01452,
  "last_vote": {
   "approved": false,
   "ask": 0,
