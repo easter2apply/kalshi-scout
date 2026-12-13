@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797153913.067079
+  "updated": 1797154222.945382
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-11",
- "last_deploy": 1797153315.5708606,
- "last_full_run": 1797153913.067079,
- "last_run": 1797153913.067079,
+ "last_deploy": 1797154223.941337,
+ "last_full_run": 1797154222.945382,
+ "last_run": 1797154222.945382,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9920,122 +9920,112 @@
  "news": {
   "events": [
    {
-    "cur": "EUR",
-    "t": 1796650200.0,
-    "title": "ECB President-Designate Hernandez de Cos Speaks"
-   },
-   {
-    "cur": "AUD",
-    "t": 1796700600.0,
-    "title": "Cash Rate"
-   },
-   {
-    "cur": "AUD",
-    "t": 1796700600.0,
-    "title": "RBA Rate Statement"
-   },
-   {
-    "cur": "AUD",
-    "t": 1796704200.0,
-    "title": "RBA Press Conference"
-   },
-   {
-    "cur": "NZD",
-    "t": 1796778000.0,
-    "title": "Official Cash Rate"
-   },
-   {
-    "cur": "NZD",
-    "t": 1796778000.0,
-    "title": "RBNZ Monetary Policy Statement"
-   },
-   {
-    "cur": "NZD",
-    "t": 1796778000.0,
-    "title": "RBNZ Rate Statement"
-   },
-   {
-    "cur": "NZD",
-    "t": 1796781600.0,
-    "title": "RBNZ Press Conference"
-   },
-   {
     "cur": "CAD",
-    "t": 1796827500.0,
-    "title": "BOC Rate Statement"
-   },
-   {
-    "cur": "CAD",
-    "t": 1796827500.0,
-    "title": "Overnight Rate"
-   },
-   {
-    "cur": "CAD",
-    "t": 1796830200.0,
-    "title": "BOC Press Conference"
-   },
-   {
-    "cur": "USD",
-    "t": 1796842800.0,
-    "title": "Federal Funds Rate"
-   },
-   {
-    "cur": "USD",
-    "t": 1796842800.0,
-    "title": "FOMC Economic Projections"
-   },
-   {
-    "cur": "USD",
-    "t": 1796842800.0,
-    "title": "FOMC Statement"
-   },
-   {
-    "cur": "USD",
-    "t": 1796844600.0,
-    "title": "FOMC Press Conference"
-   },
-   {
-    "cur": "CHF",
-    "t": 1796891400.0,
-    "title": "SNB Monetary Policy Assessment"
-   },
-   {
-    "cur": "CHF",
-    "t": 1796891400.0,
-    "title": "SNB Policy Rate"
-   },
-   {
-    "cur": "CHF",
-    "t": 1796893200.0,
-    "title": "SNB Press Conference"
-   },
-   {
-    "cur": "USD",
-    "t": 1796909400.0,
-    "title": "Core CPI m/m"
-   },
-   {
-    "cur": "USD",
-    "t": 1796909400.0,
-    "title": "Core CPI y/y"
-   },
-   {
-    "cur": "USD",
-    "t": 1796909400.0,
+    "t": 1797255000.0,
     "title": "CPI m/m"
    },
    {
-    "cur": "USD",
-    "t": 1796909400.0,
-    "title": "CPI y/y"
+    "cur": "CAD",
+    "t": 1797255000.0,
+    "title": "Median CPI y/y"
+   },
+   {
+    "cur": "CAD",
+    "t": 1797255000.0,
+    "title": "Trimmed CPI y/y"
    },
    {
     "cur": "GBP",
-    "t": 1796972400.0,
-    "title": "GDP m/m"
+    "t": 1797318000.0,
+    "title": "Unemployment Rate"
+   },
+   {
+    "cur": "USD",
+    "t": 1797341400.0,
+    "title": "Core PPI m/m"
+   },
+   {
+    "cur": "USD",
+    "t": 1797341400.0,
+    "title": "PPI m/m"
+   },
+   {
+    "cur": "GBP",
+    "t": 1797404400.0,
+    "title": "CPI y/y"
+   },
+   {
+    "cur": "USD",
+    "t": 1797427800.0,
+    "title": "Core Retail Sales m/m"
+   },
+   {
+    "cur": "USD",
+    "t": 1797427800.0,
+    "title": "Retail Sales m/m"
+   },
+   {
+    "cur": "NZD",
+    "t": 1797457500.0,
+    "title": "GDP q/q"
+   },
+   {
+    "cur": "AUD",
+    "t": 1797467400.0,
+    "title": "Employment Change"
+   },
+   {
+    "cur": "AUD",
+    "t": 1797467400.0,
+    "title": "Unemployment Rate"
+   },
+   {
+    "cur": "GBP",
+    "t": 1797508800.0,
+    "title": "Monetary Policy Summary"
+   },
+   {
+    "cur": "GBP",
+    "t": 1797508800.0,
+    "title": "MPC Official Bank Rate Votes"
+   },
+   {
+    "cur": "GBP",
+    "t": 1797508800.0,
+    "title": "Official Bank Rate"
+   },
+   {
+    "cur": "EUR",
+    "t": 1797513300.0,
+    "title": "Main Refinancing Rate"
+   },
+   {
+    "cur": "EUR",
+    "t": 1797513300.0,
+    "title": "Monetary Policy Statement"
+   },
+   {
+    "cur": "EUR",
+    "t": 1797515100.0,
+    "title": "ECB Press Conference"
+   },
+   {
+    "cur": "JPY",
+    "t": 1797564600.0,
+    "title": "BOJ Policy Rate"
+   },
+   {
+    "cur": "JPY",
+    "t": 1797564600.0,
+    "title": "Monetary Policy Statement"
+   },
+   {
+    "cur": "JPY",
+    "t": 1797575400.0,
+    "title": "BOJ Press Conference"
    }
   ],
-  "fetched": 1797132616.703248
+  "fetched": 1797154223.9186137
  },
  "old_records": [
   {
