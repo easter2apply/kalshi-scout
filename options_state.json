@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797347115.178956
+  "updated": 1797347414.867682
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -7107,67 +7107,6 @@
    "kind": "event",
    "lines": [],
    "ok": true,
-   "t": 1796658913.2961698,
-   "text": "\ud83c\udfaf DIA ORB signal finished on DIA: target +1.5R on DIA (+1.5R). No option was held (signal only).",
-   "title": "DIA ORB signal finished",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1796659228.7488341,
-   "text": "\ud83d\udc40 SPY 10:55 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
-   "title": "SPY breakout watch",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "The data says go. Opening range is $3.43 (0.48% of the price).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Hard no. Paused (drawdown over 35%).",
-     "vote": false,
-     "who": "Risk"
-    },
-    {
-     "say": "It's moving our way. Strong red 5-min close outside the range, then the next candle held and made a new low.",
-     "vote": true,
-     "who": "Momentum"
-    },
-    {
-     "say": "Clock agrees: Entry at 11:00 ET, inside the 10:00\u201312:00 window.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "Begrudgingly yes: Stop $1.43 away, target 1.5\u00d7 that.",
-     "vote": true,
-     "who": "Doubt"
-    },
-    {
-     "say": "Nothing in the press to scare me. No headlines today; StockTwits 2 bullish / 7 bearish.",
-     "vote": true,
-     "who": "The Reporter"
-    }
-   ],
-   "ok": false,
-   "t": 1796659517.205456,
-   "text": null,
-   "title": "SPY PUT (opening range breakout)",
-   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on SPY's levels.",
-   "who": null
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": true,
    "t": 1796661314.0261679,
    "text": "\ud83d\udd12 SPY 11:30 ET: 1R reached. Stop moves to breakeven at 721.63 (SPY level). The trade can't lose on SPY's move now.",
    "title": "SPY stop to breakeven",
@@ -8274,6 +8213,36 @@
    "title": "AMZN range set: 255.37\u2013259.49",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1797347416.501281,
+   "text": "\ud83d\udc40 SPY 10:05 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "SPY breakout watch",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1797347416.5014865,
+   "text": "\ud83d\udc40 DIA 10:05 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "DIA breakout watch",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1797347416.5016868,
+   "text": "\ud83d\udc40 AMZN 10:05 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "AMZN breakout watch",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8924,9 +8893,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-14",
- "last_deploy": 1797346826.847297,
- "last_full_run": 1797347115.178956,
- "last_run": 1797347115.178956,
+ "last_deploy": 1797347419.015574,
+ "last_full_run": 1797347414.867682,
+ "last_run": 1797347414.867682,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10069,20 +10038,35 @@
       255.79,
       255.17,
       255.53
+     ],
+     [
+      "10:05",
+      255.56,
+      255.62,
+      254.56,
+      254.56
      ]
     ],
-    "checked": 1797347115.178956,
+    "checked": 1797347414.867682,
     "entered": false,
-    "events": [],
-    "last": 255.535,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 605,
+      "t": "10:05",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 254.555,
     "orh": 259.49,
     "orl": 255.37,
     "pair": "AMZN",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "605:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    },
    "DIA": {
@@ -10135,20 +10119,35 @@
       483.82,
       483.2,
       483.78
+     ],
+     [
+      "10:05",
+      482.96,
+      482.96,
+      482.91,
+      482.91
      ]
     ],
-    "checked": 1797347115.178956,
+    "checked": 1797347414.867682,
     "entered": false,
-    "events": [],
-    "last": 483.78,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 605,
+      "t": "10:05",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 482.91,
     "orh": 486.84,
     "orl": 483.72,
     "pair": "DIA",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "605:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    },
    "SPY": {
@@ -10201,20 +10200,35 @@
       698.7,
       696.98,
       697.51
+     ],
+     [
+      "10:05",
+      697.55,
+      697.66,
+      696.76,
+      696.78
      ]
     ],
-    "checked": 1797347115.178956,
+    "checked": 1797347414.867682,
     "entered": false,
-    "events": [],
-    "last": 697.51,
+    "events": [
+     {
+      "kind": "pend",
+      "mins": 605,
+      "t": "10:05",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     }
+    ],
+    "last": 696.78,
     "orh": 701.77,
     "orl": 697.525,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
-     "range"
+     "range",
+     "605:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    }
   }
