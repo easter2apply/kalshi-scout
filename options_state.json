@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797360018.374131
+  "updated": 1797360320.120553
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1797357026.0576072
  },
  "equity": [
-  [
-   1796001320,
-   695.0
-  ],
   [
    1796002215,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1797359416,
    695.0
+  ],
+  [
+   1797360320,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,16 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1796742915.5358236,
-   "text": "\ud83d\udc40 SPY 10:10 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
-   "title": "SPY breakout watch",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8336,6 +8326,16 @@
    "title": "DIA ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": true,
+   "t": 1797360323.8505085,
+   "text": "\ud83d\udd12 SPY 1:40 ET: 1R reached. Stop moves to breakeven at 694.78 (SPY level). The trade can't lose on SPY's move now.",
+   "title": "SPY stop to breakeven",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8986,9 +8986,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-14",
- "last_deploy": 1797360021.504676,
- "last_full_run": 1797360018.374131,
- "last_run": 1797360018.374131,
+ "last_deploy": 1797360324.907145,
+ "last_full_run": 1797360320.120553,
+ "last_run": 1797360320.120553,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10414,9 +10414,16 @@
       253.92,
       253.66,
       253.8
+     ],
+     [
+      "1:40",
+      253.82,
+      253.94,
+      253.34,
+      253.38
      ]
     ],
-    "checked": 1797360018.374131,
+    "checked": 1797360320.120553,
     "entered": true,
     "events": [
      {
@@ -10438,7 +10445,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 253.8,
+    "last": 253.375,
     "orh": 259.49,
     "orl": 255.37,
     "pair": "AMZN",
@@ -10809,9 +10816,16 @@
       479.08,
       478.85,
       479.02
+     ],
+     [
+      "1:40",
+      479.06,
+      479.06,
+      478.6,
+      478.68
      ]
     ],
-    "checked": 1797360018.374131,
+    "checked": 1797360320.120553,
     "entered": true,
     "events": [
      {
@@ -10839,7 +10853,7 @@
       "txt": "Target hit: +1.5R"
      }
     ],
-    "last": 479.025,
+    "last": 478.68,
     "orh": 486.84,
     "orl": 483.72,
     "pair": "DIA",
@@ -11218,9 +11232,16 @@
       692.52,
       691.99,
       692.2
+     ],
+     [
+      "1:40",
+      692.12,
+      692.37,
+      691.29,
+      691.48
      ]
     ],
-    "checked": 1797360018.374131,
+    "checked": 1797360320.120553,
     "entered": true,
     "events": [
      {
@@ -11234,9 +11255,15 @@
       "mins": 610,
       "t": "10:10",
       "txt": "SHORT at 694.78, stop 697.66, target 690.47"
+     },
+     {
+      "kind": "be",
+      "mins": 820,
+      "t": "1:40",
+      "txt": "1R reached. Stop moves to breakeven at 694.78"
      }
     ],
-    "last": 692.2,
+    "last": 691.48,
     "orh": 701.77,
     "orl": 697.525,
     "pair": "SPY",
@@ -11244,11 +11271,12 @@
     "phase": "short",
     "sent": [
      "range",
-     "605:pend"
+     "605:pend",
+     "820:be"
     ],
-    "status": "SHORT trade open",
+    "status": "SHORT trade open, stop at breakeven",
     "trade": {
-     "be": false,
+     "be": true,
      "dir": -1,
      "entry": 694.785,
      "entry_label": "10:10",
@@ -11257,7 +11285,7 @@
      "exit_mins": null,
      "one_r": 2.875,
      "result": null,
-     "stop": 697.66,
+     "stop": 694.785,
      "stop0": 697.66,
      "target": 690.4725
     }
@@ -11318,11 +11346,11 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 17.429743281471332,
-   "atr_pips": 1.2000733848606566,
-   "bar": "2026-12-15T18:15:00",
-   "chg": 0.01578968144317374,
-   "close": 253.37,
+   "adx": 17.053499449120473,
+   "atr_pips": 1.156496714995436,
+   "bar": "2026-12-15T18:30:00",
+   "chg": 0.017763391623569057,
+   "close": 253.375,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -11337,18 +11365,18 @@
      "ADX 17 (needs 18)"
     ]
    },
-   "rsi": 46.266574954655376,
+   "rsi": 46.29549415865433,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
   },
   "DIA": {
-   "adx": 57.60231343440963,
-   "atr_pips": 0.9615099202991525,
-   "bar": "2026-12-15T18:15:00",
-   "chg": -1.2703482382031774,
-   "close": 479.135,
+   "adx": 56.66463528547432,
+   "atr_pips": 0.9374734974206416,
+   "bar": "2026-12-15T18:30:00",
+   "chg": -1.3641046775190613,
+   "close": 478.68,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
@@ -11363,7 +11391,7 @@
      "MACD against us (down)"
     ]
    },
-   "rsi": 27.35459437017552,
+   "rsi": 25.918988116346398,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -11525,26 +11553,25 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 44.86188038746751,
-   "atr_pips": 2.0287388459110667,
-   "bar": "2026-12-15T18:15:00",
-   "chg": -0.6667622598221935,
-   "close": 692.75,
+   "adx": 44.002520689497864,
+   "atr_pips": 1.9995432142939262,
+   "bar": "2026-12-15T18:30:00",
+   "chg": -0.848867221106963,
+   "close": 691.48,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": -1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
     "tf": "M15",
     "waiting": [
-     "a pullback to the trend line or a fresh crossover",
-     "MACD against us (down)"
+     "a pullback to the trend line or a fresh crossover"
     ]
    },
-   "rsi": 35.169177205134005,
+   "rsi": 32.28889311662418,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -11954,18 +11981,18 @@
  "tg_offset": 225750261,
  "ticker": [
   {
-   "c": -0.67,
-   "p": "692.75",
+   "c": -0.85,
+   "p": "691.48",
    "s": "SPY"
   },
   {
-   "c": -1.27,
-   "p": "479.13",
+   "c": -1.36,
+   "p": "478.68",
    "s": "DIA"
   },
   {
    "c": 0.02,
-   "p": "253.37",
+   "p": "253.38",
    "s": "AMZN"
   }
  ],
