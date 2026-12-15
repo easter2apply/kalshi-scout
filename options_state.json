@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797348014.067007
+  "updated": 1797348311.693105
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -7107,16 +7107,6 @@
    "kind": "event",
    "lines": [],
    "ok": null,
-   "t": 1796742037.2871754,
-   "text": "\ud83d\udccf SPY opening range is set (9:30\u201310:00 ET)\nHigh 725.77 \u00b7 Low 722.09 \u00b7 size $3.68\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "SPY range set: 722.09\u2013725.77",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
    "t": 1796742037.2873087,
    "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 506.50 \u00b7 Low 505.34 \u00b7 size $1.16\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
    "title": "DIA range set: 505.34\u2013506.50",
@@ -8336,6 +8326,16 @@
    "title": "AMZN PUT (opening range breakout)",
    "verdict": "SIGNAL ONLY 4\u20132: paused (drawdown over 35%). Tracked on AMZN's levels.",
    "who": null
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": false,
+   "t": 1797348316.0859067,
+   "text": "\ud83d\uded1 AMZN ORB signal finished on AMZN: stop on AMZN (-1.0R). No option was held (signal only).",
+   "title": "AMZN ORB signal finished",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8986,9 +8986,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-14",
- "last_deploy": 1797347419.015574,
- "last_full_run": 1797348014.067007,
- "last_run": 1797348014.067007,
+ "last_deploy": 1797348316.9814062,
+ "last_full_run": 1797348311.693105,
+ "last_run": 1797348311.693105,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10134,9 +10134,16 @@
       254.58,
       253.58,
       253.9
+     ],
+     [
+      "10:20",
+      253.95,
+      256.36,
+      253.85,
+      255.7
      ]
     ],
-    "checked": 1797348014.067007,
+    "checked": 1797348311.693105,
     "entered": true,
     "events": [
      {
@@ -10150,19 +10157,26 @@
       "mins": 610,
       "t": "10:10",
       "txt": "SHORT at 253.75, stop 255.62, target 250.94"
+     },
+     {
+      "kind": "sl",
+      "mins": 620,
+      "t": "10:20",
+      "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 253.895,
+    "last": 255.7,
     "orh": 259.49,
     "orl": 255.37,
     "pair": "AMZN",
     "paper_only": true,
-    "phase": "short",
+    "phase": "done",
     "sent": [
      "range",
-     "605:pend"
+     "605:pend",
+     "exit:620"
     ],
-    "status": "SHORT trade open",
+    "status": "Trade finished: -1.0R",
     "trade": {
      "be": false,
      "dir": -1,
@@ -10170,9 +10184,9 @@
      "entry_label": "10:10",
      "entry_mins": 610,
      "entry_t": "2026-12-15T15:10:00",
-     "exit_mins": null,
+     "exit_mins": 620,
      "one_r": 1.8700000000000045,
-     "result": null,
+     "result": -1.0,
      "stop": 255.62,
      "stop0": 255.62,
      "target": 250.945
@@ -10249,9 +10263,16 @@
       482.36,
       482.17,
       482.36
+     ],
+     [
+      "10:20",
+      482.38,
+      482.94,
+      482.38,
+      482.94
      ]
     ],
-    "checked": 1797348014.067007,
+    "checked": 1797348311.693105,
     "entered": true,
     "events": [
      {
@@ -10267,7 +10288,7 @@
       "txt": "SHORT at 482.19, stop 482.96, target 481.04"
      }
     ],
-    "last": 482.36,
+    "last": 482.945,
     "orh": 486.84,
     "orl": 483.72,
     "pair": "DIA",
@@ -10364,9 +10385,16 @@
       696.1,
       694.08,
       695.11
+     ],
+     [
+      "10:20",
+      695.15,
+      697.49,
+      694.98,
+      696.97
      ]
     ],
-    "checked": 1797348014.067007,
+    "checked": 1797348311.693105,
     "entered": true,
     "events": [
      {
@@ -10382,7 +10410,7 @@
       "txt": "SHORT at 694.78, stop 697.66, target 690.47"
      }
     ],
-    "last": 695.11,
+    "last": 696.965,
     "orh": 701.77,
     "orl": 697.525,
     "pair": "SPY",
