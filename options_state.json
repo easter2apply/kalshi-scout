@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797396911.573844
+  "updated": 1797397217.356609
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -876,7 +876,7 @@
   "total": 104
  },
  "day": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "halted": false,
   "start_nav": 695.0
  },
@@ -1006,6 +1006,15 @@
    "rejected": 3,
    "setups": 3,
    "start_nav": 695.0
+  },
+  "2026-12-16": {
+   "approved": 0,
+   "benched": 0,
+   "news": 0,
+   "opened": 0,
+   "rejected": 0,
+   "setups": 0,
+   "start_nav": 695.0
   }
  },
  "dirs_today": {
@@ -1019,10 +1028,6 @@
   "fetched": 1797357026.0576072
  },
  "equity": [
-  [
-   1796038224,
-   695.0
-  ],
   [
    1796039115,
    695.0
@@ -7018,6 +7023,10 @@
   [
    1797396313,
    695.0
+  ],
+  [
+   1797397217,
+   695.0
   ]
  ],
  "errors": [
@@ -8986,9 +8995,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-15",
- "last_deploy": 1797396313.8890321,
- "last_full_run": 1797396911.573844,
- "last_run": 1797396911.573844,
+ "last_deploy": 1797397217.9795203,
+ "last_full_run": 1797397217.356609,
+ "last_run": 1797397217.356609,
  "last_vote": {
   "approved": false,
   "ask": 0,
