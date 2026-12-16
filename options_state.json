@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797439521.570779
+  "updated": 1797439813.516951
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1003,8 +1003,8 @@
    "benched": 0,
    "news": 0,
    "opened": 0,
-   "rejected": 0,
-   "setups": 0,
+   "rejected": 1,
+   "setups": 1,
    "start_nav": 695.0
   }
  },
@@ -7107,16 +7107,6 @@
    "kind": "event",
    "lines": [],
    "ok": null,
-   "t": 1796828429.032519,
-   "text": "\ud83d\udccf SPY opening range is set (9:30\u201310:00 ET)\nHigh 727.39 \u00b7 Low 722.02 \u00b7 size $5.37\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
-   "title": "SPY range set: 722.02\u2013727.39",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
    "t": 1796828429.0326083,
    "text": "\ud83d\udccf DIA opening range is set (9:30\u201310:00 ET)\nHigh 509.87 \u00b7 Low 506.00 \u00b7 size $3.87\n\nWatching 5-min candles until 12:00. Signal = a strong candle closes outside the range, then the next one holds outside and makes a new high (calls) or low (puts).",
    "title": "DIA range set: 506.00\u2013509.87",
@@ -8274,6 +8264,47 @@
    "title": "DIA breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "Numbers check out: Opening range is $1.96 (0.41% of the price).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Blocked. Paused (drawdown over 35%).",
+     "vote": false,
+     "who": "Risk"
+    },
+    {
+     "say": "Engine's running: Strong green 5-min close outside the range, then the next candle held and made a new high.",
+     "vote": true,
+     "who": "Momentum"
+    },
+    {
+     "say": "Good window. Entry at 11:45 ET, inside the 10:00\u201312:00 window.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Hm. Stop $1.23 away, target 1.5\u00d7 that. I can't argue.",
+     "vote": true,
+     "who": "Doubt"
+    },
+    {
+     "say": "Checked the wires: No headlines today; StockTwits 2 bullish / 5 bearish.",
+     "vote": true,
+     "who": "The Reporter"
+    }
+   ],
+   "ok": false,
+   "t": 1797439817.8871047,
+   "text": null,
+   "title": "DIA CALL (opening range breakout)",
+   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on DIA's levels.",
+   "who": null
   }
  ],
  "history": [
@@ -8925,42 +8956,60 @@
  },
  "last_daily": "2026-12-15",
  "last_deploy": 1797439526.798703,
- "last_full_run": 1797439521.570779,
- "last_run": 1797439521.570779,
+ "last_full_run": 1797439813.516951,
+ "last_run": 1797439813.516951,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    256.46,
-    256.61,
-    257.085,
-    256.245,
-    255.91,
-    255.59,
-    255.535,
-    254.555,
-    253.75
+    476.15,
+    477.045,
+    477.565,
+    475.89,
+    476.16,
+    476.405,
+    475.82,
+    476.62,
+    477.37,
+    477.62,
+    477.81,
+    477.7,
+    477.0,
+    476.96,
+    476.51,
+    477.12,
+    477.37,
+    477.13,
+    477.09,
+    476.595,
+    477.45,
+    477.44,
+    476.91,
+    477.45,
+    477.4,
+    478.42,
+    478.975
    ],
-   "entry": 253.75,
+   "entry": 478.975,
    "prec": 2,
-   "sl": 255.62,
+   "sl": 477.745,
    "tf": "5m",
-   "tp": 250.945
+   "tp": 480.82000000000005
   },
-  "detail": "AMZN $253.75 \u00b7 stock stop 255.62 \u00b7 target 250.94",
+  "detail": "DIA $478.98 \u00b7 stock stop 477.75 \u00b7 target 480.82",
   "edge": 0,
-  "label": "AMZN PUT (opening range breakout)",
-  "side": "PUT",
+  "label": "DIA CALL (opening range breakout)",
+  "side": "CALL",
   "url": "https://app.alpaca.markets/",
   "votes": {
    "Doubt": [
     true,
-    "stop $1.87 away, target 1.5\u00d7 that"
+    "stop $1.23 away, target 1.5\u00d7 that"
    ],
    "Momentum": [
     true,
-    "strong red 5-min close outside the range, then the next candle held and made a new low"
+    "strong green 5-min close outside the range, then the next candle held and made a new high"
    ],
    "Risk": [
     false,
@@ -8968,18 +9017,18 @@
    ],
    "The Quant": [
     true,
-    "opening range is $4.12 (1.62% of the price)"
+    "opening range is $1.96 (0.41% of the price)"
    ],
    "The Reporter": [
-    false,
-    "StockTwits crowd is 14 to 3 bullish"
+    true,
+    "no headlines today; StockTwits 2 bullish / 5 bearish"
    ],
    "Time": [
     true,
-    "entry at 10:10 ET, inside the 10:00\u201312:00 window"
+    "entry at 11:45 ET, inside the 10:00\u201312:00 window"
    ]
   },
-  "when": 1797347713.544016
+  "when": 1797439813.516951
  },
  "last_weekly": "2026-12-11",
  "lb_done": {
@@ -10191,9 +10240,16 @@
       247.91,
       246.69,
       247.72
+     ],
+     [
+      "11:45",
+      247.66,
+      248.57,
+      247.51,
+      248.41
      ]
     ],
-    "checked": 1797439521.570779,
+    "checked": 1797439813.516951,
     "entered": false,
     "events": [
      {
@@ -10209,7 +10265,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 247.725,
+    "last": 248.405,
     "orh": 249.81,
     "orl": 246.05,
     "pair": "AMZN",
@@ -10405,10 +10461,17 @@
       478.42,
       477.75,
       478.42
+     ],
+     [
+      "11:45",
+      478.25,
+      478.98,
+      478.25,
+      478.98
      ]
     ],
-    "checked": 1797439521.570779,
-    "entered": false,
+    "checked": 1797439813.516951,
+    "entered": true,
     "events": [
      {
       "kind": "pend",
@@ -10427,21 +10490,41 @@
       "mins": 700,
       "t": "11:40",
       "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
+     },
+     {
+      "kind": "entry",
+      "mins": 705,
+      "t": "11:45",
+      "txt": "LONG at 478.98, stop 477.75, target 480.82"
      }
     ],
-    "last": 478.42,
+    "last": 478.975,
     "orh": 477.695,
     "orl": 475.735,
     "pair": "DIA",
-    "phase": "pending",
+    "paper_only": true,
+    "phase": "long",
     "sent": [
      "range",
      "625:pend",
      "630:fail",
      "700:pend"
     ],
-    "status": "Strong close above the range high. Waiting for the next candle to hold above and make a new high",
-    "trade": null
+    "status": "LONG trade open",
+    "trade": {
+     "be": false,
+     "dir": 1,
+     "entry": 478.975,
+     "entry_label": "11:45",
+     "entry_mins": 705,
+     "entry_t": "2026-12-16T16:45:00",
+     "exit_mins": null,
+     "one_r": 1.2300000000000182,
+     "result": null,
+     "stop": 477.745,
+     "stop0": 477.745,
+     "target": 480.82000000000005
+    }
    },
    "SPY": {
     "candles": [
@@ -10633,12 +10716,19 @@
       692.12,
       690.0,
       691.85
+     ],
+     [
+      "11:45",
+      692.02,
+      693.07,
+      691.4,
+      692.84
      ]
     ],
-    "checked": 1797439521.570779,
+    "checked": 1797439813.516951,
     "entered": false,
     "events": [],
-    "last": 691.85,
+    "last": 692.84,
     "orh": 692.23,
     "orl": 688.33,
     "pair": "SPY",
