@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797762913.648131
+  "updated": 1797763216.163556
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -8925,8 +8925,8 @@
  },
  "last_daily": "2026-12-18",
  "last_deploy": 1797762622.0561829,
- "last_full_run": 1797762913.648131,
- "last_run": 1797762913.648131,
+ "last_full_run": 1797763216.163556,
+ "last_run": 1797763216.163556,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9884,111 +9884,26 @@
   "events": [
    {
     "cur": "CAD",
-    "t": 1797255000.0,
-    "title": "CPI m/m"
-   },
-   {
-    "cur": "CAD",
-    "t": 1797255000.0,
-    "title": "Median CPI y/y"
-   },
-   {
-    "cur": "CAD",
-    "t": 1797255000.0,
-    "title": "Trimmed CPI y/y"
-   },
-   {
-    "cur": "GBP",
-    "t": 1797318000.0,
-    "title": "Unemployment Rate"
+    "t": 1798032600.0,
+    "title": "GDP m/m"
    },
    {
     "cur": "USD",
-    "t": 1797341400.0,
-    "title": "Core PPI m/m"
+    "t": 1798032600.0,
+    "title": "Core PCE Price Index m/m"
    },
    {
     "cur": "USD",
-    "t": 1797341400.0,
-    "title": "PPI m/m"
-   },
-   {
-    "cur": "GBP",
-    "t": 1797404400.0,
-    "title": "CPI y/y"
-   },
-   {
-    "cur": "USD",
-    "t": 1797427800.0,
-    "title": "Core Retail Sales m/m"
-   },
-   {
-    "cur": "USD",
-    "t": 1797427800.0,
-    "title": "Retail Sales m/m"
-   },
-   {
-    "cur": "NZD",
-    "t": 1797457500.0,
-    "title": "GDP q/q"
-   },
-   {
-    "cur": "AUD",
-    "t": 1797467400.0,
-    "title": "Employment Change"
-   },
-   {
-    "cur": "AUD",
-    "t": 1797467400.0,
-    "title": "Unemployment Rate"
-   },
-   {
-    "cur": "GBP",
-    "t": 1797508800.0,
-    "title": "Monetary Policy Summary"
-   },
-   {
-    "cur": "GBP",
-    "t": 1797508800.0,
-    "title": "MPC Official Bank Rate Votes"
-   },
-   {
-    "cur": "GBP",
-    "t": 1797508800.0,
-    "title": "Official Bank Rate"
-   },
-   {
-    "cur": "EUR",
-    "t": 1797513300.0,
-    "title": "Main Refinancing Rate"
-   },
-   {
-    "cur": "EUR",
-    "t": 1797513300.0,
-    "title": "Monetary Policy Statement"
-   },
-   {
-    "cur": "EUR",
-    "t": 1797515100.0,
-    "title": "ECB Press Conference"
+    "t": 1798032600.0,
+    "title": "Final GDP q/q"
    },
    {
     "cur": "JPY",
-    "t": 1797562380.0,
-    "title": "BOJ Policy Rate"
-   },
-   {
-    "cur": "JPY",
-    "t": 1797562380.0,
-    "title": "Monetary Policy Statement"
-   },
-   {
-    "cur": "JPY",
-    "t": 1797575400.0,
-    "title": "BOJ Press Conference"
+    "t": 1798074300.0,
+    "title": "BOJ Gov Ueda Speaks"
    }
   ],
-  "fetched": 1797741316.5574708
+  "fetched": 1797763216.9381714
  },
  "old_records": [
   {
