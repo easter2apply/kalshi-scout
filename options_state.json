@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797877217.176104
+  "updated": 1797877516.990145
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -8956,8 +8956,8 @@
  },
  "last_daily": "2026-12-20",
  "last_deploy": 1797877220.037655,
- "last_full_run": 1797877217.176104,
- "last_run": 1797877217.176104,
+ "last_full_run": 1797877516.990145,
+ "last_run": 1797877516.990145,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10278,9 +10278,16 @@
       268.8,
       268.47,
       268.51
+     ],
+     [
+      "1:20",
+      268.52,
+      268.55,
+      268.37,
+      268.42
      ]
     ],
-    "checked": 1797877217.176104,
+    "checked": 1797877516.990145,
     "entered": false,
     "events": [
      {
@@ -10290,7 +10297,7 @@
       "txt": "No setup by 12:00 ET. Done for the day"
      }
     ],
-    "last": 268.515,
+    "last": 268.42,
     "orh": 269.64,
     "orl": 267.385,
     "pair": "AMZN",
@@ -10585,7 +10592,7 @@
       496.62
      ]
     ],
-    "checked": 1797877217.176104,
+    "checked": 1797877516.990145,
     "entered": true,
     "events": [
      {
@@ -10971,9 +10978,16 @@
       730.64,
       730.37,
       730.39
+     ],
+     [
+      "1:20",
+      730.32,
+      730.69,
+      730.31,
+      730.69
      ]
     ],
-    "checked": 1797877217.176104,
+    "checked": 1797877516.990145,
     "entered": false,
     "events": [
      {
@@ -11007,7 +11021,7 @@
       "txt": "No setup by 12:00 ET. Done for the day"
      }
     ],
-    "last": 730.39,
+    "last": 730.69,
     "orh": 733.41,
     "orl": 729.32,
     "pair": "SPY",
