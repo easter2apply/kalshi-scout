@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797869417.133753
+  "updated": 1797869719.00755
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -8956,8 +8956,8 @@
  },
  "last_daily": "2026-12-20",
  "last_deploy": 1797869420.3128724,
- "last_full_run": 1797869417.133753,
- "last_run": 1797869417.133753,
+ "last_full_run": 1797869719.00755,
+ "last_run": 1797869719.00755,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10096,12 +10096,19 @@
       268.93,
       268.24,
       268.9
+     ],
+     [
+      "11:10",
+      268.91,
+      269.06,
+      268.02,
+      268.06
      ]
     ],
-    "checked": 1797869417.133753,
+    "checked": 1797869719.00755,
     "entered": false,
     "events": [],
-    "last": 268.905,
+    "last": 268.065,
     "orh": 269.64,
     "orl": 267.385,
     "pair": "AMZN",
@@ -10248,7 +10255,7 @@
       497.92
      ]
     ],
-    "checked": 1797869417.133753,
+    "checked": 1797869719.00755,
     "entered": true,
     "events": [
      {
@@ -10445,9 +10452,16 @@
       732.57,
       732.1,
       732.37
+     ],
+     [
+      "11:10",
+      732.39,
+      732.41,
+      731.49,
+      731.68
      ]
     ],
-    "checked": 1797869417.133753,
+    "checked": 1797869719.00755,
     "entered": false,
     "events": [
      {
@@ -10463,7 +10477,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 732.37,
+    "last": 731.68,
     "orh": 733.41,
     "orl": 729.32,
     "pair": "SPY",
@@ -10532,11 +10546,11 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 42.38641376190737,
-   "atr_pips": 1.1064698291188706,
-   "bar": "2026-12-21T15:45:00",
-   "chg": 1.322351518815173,
-   "close": 268.18,
+   "adx": 41.839199354160144,
+   "atr_pips": 1.1020791267856234,
+   "bar": "2026-12-21T16:00:00",
+   "chg": 1.2789028260540996,
+   "close": 268.065,
    "h4_trend": 1,
    "prec": 2,
    "ready": {
@@ -10551,33 +10565,33 @@
      "MACD against us (up)"
     ]
    },
-   "rsi": 66.80329418475215,
+   "rsi": 65.73181769710487,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
   },
   "DIA": {
-   "adx": 35.74404292952538,
-   "atr_pips": 0.7417628380278778,
-   "bar": "2026-12-21T15:45:00",
-   "chg": 0.5713132128797788,
-   "close": 498.18,
+   "adx": 35.97851210180845,
+   "atr_pips": 0.7094940643804205,
+   "bar": "2026-12-21T16:00:00",
+   "chg": 0.518825073180578,
+   "close": 497.92,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 3,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "RSI 76 (stretched)"
+     "1-hour trend disagrees"
     ]
    },
-   "rsi": 75.56331764639157,
+   "rsi": 72.09008845617353,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -10739,26 +10753,26 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 39.91127045224431,
-   "atr_pips": 1.5605665094275003,
-   "bar": "2026-12-21T15:45:00",
-   "chg": 0.6723405425472083,
-   "close": 732.2,
+   "adx": 40.73988982880387,
+   "atr_pips": 1.5433831873820656,
+   "bar": "2026-12-21T16:00:00",
+   "chg": 0.6008442067344055,
+   "close": 731.68,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 3,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
      "a pullback to the trend line or a fresh crossover",
-     "RSI 79 (stretched)"
+     "1-hour trend disagrees"
     ]
    },
-   "rsi": 78.63147888725223,
+   "rsi": 74.60309900837606,
    "setup": null,
    "spread_pips": 0,
    "tradeable": true,
@@ -11168,18 +11182,18 @@
  "tg_offset": 225750262,
  "ticker": [
   {
-   "c": 0.67,
-   "p": "732.20",
+   "c": 0.6,
+   "p": "731.68",
    "s": "SPY"
   },
   {
-   "c": 0.57,
-   "p": "498.18",
+   "c": 0.52,
+   "p": "497.92",
    "s": "DIA"
   },
   {
-   "c": 1.32,
-   "p": "268.18",
+   "c": 1.28,
+   "p": "268.06",
    "s": "AMZN"
   }
  ],
