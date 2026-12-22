@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1797952817.857674
+  "updated": 1797953116.981531
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1003,8 +1003,8 @@
    "benched": 0,
    "news": 0,
    "opened": 0,
-   "rejected": 1,
-   "setups": 1,
+   "rejected": 2,
+   "setups": 2,
    "start_nav": 695.0
   }
  },
@@ -7106,16 +7106,6 @@
   {
    "kind": "event",
    "lines": [],
-   "ok": null,
-   "t": 1797267926.559269,
-   "text": "\ud83d\ude34 AMZN: No setup by 12:00 ET. Done for the day.",
-   "title": "AMZN: no setup today",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
    "ok": false,
    "t": 1797274221.1034071,
    "text": "\ud83d\uded1 DIA ORB signal finished on DIA: stop on DIA (-1.0R). No option was held (signal only).",
@@ -8274,6 +8264,47 @@
    "title": "AMZN breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "Numbers check out: Opening range is $1.66 (0.61% of the price).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Blocked. Paused (drawdown over 35%).",
+     "vote": false,
+     "who": "Risk"
+    },
+    {
+     "say": "Engine's running: Strong green 5-min close outside the range, then the next candle held and made a new high.",
+     "vote": true,
+     "who": "Momentum"
+    },
+    {
+     "say": "Good window. Entry at 10:20 ET, inside the 10:00\u201312:00 window.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Hm. Stop $0.83 away, target 1.5\u00d7 that. I can't argue.",
+     "vote": true,
+     "who": "Doubt"
+    },
+    {
+     "say": "Checked the wires: No earnings before we'd sell; no headlines today; StockTwits 6 bullish / 2 bearish.",
+     "vote": true,
+     "who": "The Reporter"
+    }
+   ],
+   "ok": false,
+   "t": 1797953121.971322,
+   "text": null,
+   "title": "AMZN CALL (opening range breakout)",
+   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on AMZN's levels.",
+   "who": null
   }
  ],
  "history": [
@@ -8925,41 +8956,44 @@
  },
  "last_daily": "2026-12-21",
  "last_deploy": 1797952821.492691,
- "last_full_run": 1797952817.857674,
- "last_run": 1797952817.857674,
+ "last_full_run": 1797953116.981531,
+ "last_run": 1797953116.981531,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    727.475,
-    727.59,
-    727.87,
-    727.275,
-    726.84,
-    727.17,
-    726.27,
-    726.025
+    271.06,
+    270.34,
+    270.95,
+    270.685,
+    270.655,
+    270.47,
+    270.41,
+    270.565,
+    271.01,
+    271.675,
+    271.82
    ],
-   "entry": 726.025,
+   "entry": 271.82,
    "prec": 2,
-   "sl": 727.43,
+   "sl": 270.99,
    "tf": "5m",
-   "tp": 723.9175
+   "tp": 273.06499999999994
   },
-  "detail": "SPY $726.02 \u00b7 stock stop 727.43 \u00b7 target 723.92",
+  "detail": "AMZN $271.82 \u00b7 stock stop 270.99 \u00b7 target 273.06",
   "edge": 0,
-  "label": "SPY PUT (opening range breakout)",
-  "side": "PUT",
+  "label": "AMZN CALL (opening range breakout)",
+  "side": "CALL",
   "url": "https://app.alpaca.markets/",
   "votes": {
    "Doubt": [
     true,
-    "stop $1.40 away, target 1.5\u00d7 that"
+    "stop $0.83 away, target 1.5\u00d7 that"
    ],
    "Momentum": [
     true,
-    "strong red 5-min close outside the range, then the next candle held and made a new low"
+    "strong green 5-min close outside the range, then the next candle held and made a new high"
    ],
    "Risk": [
     false,
@@ -8967,18 +9001,18 @@
    ],
    "The Quant": [
     true,
-    "opening range is $2.28 (0.31% of the price)"
+    "opening range is $1.66 (0.61% of the price)"
    ],
    "The Reporter": [
     true,
-    "no headlines today; StockTwits 2 bullish / 6 bearish"
+    "no earnings before we'd sell; no headlines today; StockTwits 6 bullish / 2 bearish"
    ],
    "Time": [
     true,
-    "entry at 10:05 ET, inside the 10:00\u201312:00 window"
+    "entry at 10:20 ET, inside the 10:00\u201312:00 window"
    ]
   },
-  "when": 1797952216.499426
+  "when": 1797953116.981531
  },
  "last_weekly": "2026-12-18",
  "lb_done": {
@@ -9986,29 +10020,56 @@
       271.89,
       270.99,
       271.68
+     ],
+     [
+      "10:20",
+      271.65,
+      272.06,
+      271.63,
+      271.82
      ]
     ],
-    "checked": 1797952817.857674,
-    "entered": false,
+    "checked": 1797953116.981531,
+    "entered": true,
     "events": [
      {
       "kind": "pend",
       "mins": 615,
       "t": "10:15",
       "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
+     },
+     {
+      "kind": "entry",
+      "mins": 620,
+      "t": "10:20",
+      "txt": "LONG at 271.82, stop 270.99, target 273.06"
      }
     ],
-    "last": 271.675,
+    "last": 271.82,
     "orh": 271.55,
     "orl": 269.895,
     "pair": "AMZN",
-    "phase": "pending",
+    "paper_only": true,
+    "phase": "long",
     "sent": [
      "range",
      "615:pend"
     ],
-    "status": "Strong close above the range high. Waiting for the next candle to hold above and make a new high",
-    "trade": null
+    "status": "LONG trade open",
+    "trade": {
+     "be": false,
+     "dir": 1,
+     "entry": 271.82,
+     "entry_label": "10:20",
+     "entry_mins": 620,
+     "entry_t": "2026-12-22T15:20:00",
+     "exit_mins": null,
+     "one_r": 0.8299999999999841,
+     "result": null,
+     "stop": 270.99,
+     "stop0": 270.99,
+     "target": 273.06499999999994
+    }
    },
    "DIA": {
     "candles": [
@@ -10069,7 +10130,7 @@
       497.72
      ]
     ],
-    "checked": 1797952817.857674,
+    "checked": 1797953116.981531,
     "entered": false,
     "events": [],
     "last": 497.72,
@@ -10152,9 +10213,16 @@
       728.53,
       726.9,
       728.15
+     ],
+     [
+      "10:20",
+      728.12,
+      728.75,
+      728.01,
+      728.29
      ]
     ],
-    "checked": 1797952817.857674,
+    "checked": 1797953116.981531,
     "entered": true,
     "events": [
      {
@@ -10176,7 +10244,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 728.155,
+    "last": 728.29,
     "orh": 728.86,
     "orl": 726.58,
     "pair": "SPY",
