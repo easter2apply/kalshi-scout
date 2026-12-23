@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798045224.504668
+  "updated": 1798045516.746551
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1798009224.3885667
  },
  "equity": [
-  [
-   1796686512,
-   695.0
-  ],
   [
    1796687414,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1798044620,
    695.0
+  ],
+  [
+   1798045517,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,16 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": true,
-   "t": 1797360323.8505085,
-   "text": "\ud83d\udd12 SPY 1:40 ET: 1R reached. Stop moves to breakeven at 694.78 (SPY level). The trade can't lose on SPY's move now.",
-   "title": "SPY stop to breakeven",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8274,6 +8264,16 @@
    "title": "AMZN ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1798045520.652017,
+   "text": "\ud83d\ude34 SPY: No setup by 12:00 ET. Done for the day.",
+   "title": "SPY: no setup today",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8924,9 +8924,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-22",
- "last_deploy": 1798044625.2647326,
- "last_full_run": 1798045224.504668,
- "last_run": 1798045224.504668,
+ "last_deploy": 1798045521.6268032,
+ "last_full_run": 1798045516.746551,
+ "last_run": 1798045516.746551,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10135,9 +10135,16 @@
       270.62,
       270.49,
       270.56
+     ],
+     [
+      "12:00",
+      270.55,
+      271.17,
+      270.55,
+      271.12
      ]
     ],
-    "checked": 1798045224.504668,
+    "checked": 1798045516.746551,
     "entered": true,
     "events": [
      {
@@ -10165,7 +10172,7 @@
       "txt": "Stopped at breakeven: 0R"
      }
     ],
-    "last": 270.56,
+    "last": 271.12,
     "orh": 273.1,
     "orl": 271.26,
     "pair": "AMZN",
@@ -10355,9 +10362,16 @@
       497.95,
       497.95,
       497.95
+     ],
+     [
+      "12:00",
+      498.03,
+      498.03,
+      498.03,
+      498.03
      ]
     ],
-    "checked": 1798045224.504668,
+    "checked": 1798045516.746551,
     "entered": true,
     "events": [
      {
@@ -10391,7 +10405,7 @@
       "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 497.95,
+    "last": 498.03,
     "orh": 499.015,
     "orl": 497.56,
     "pair": "DIA",
@@ -10631,20 +10645,35 @@
       729.86,
       729.62,
       729.86
+     ],
+     [
+      "12:00",
+      729.88,
+      730.46,
+      729.78,
+      730.18
      ]
     ],
-    "checked": 1798045224.504668,
+    "checked": 1798045516.746551,
     "entered": false,
-    "events": [],
-    "last": 729.86,
+    "events": [
+     {
+      "kind": "none",
+      "mins": 720,
+      "t": "12:00",
+      "txt": "No setup by 12:00 ET. Done for the day"
+     }
+    ],
+    "last": 730.18,
     "orh": 731.55,
     "orl": 726.94,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "none",
     "sent": [
-     "range"
+     "range",
+     "720:none"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "No setup today",
     "trade": null
    }
   }
