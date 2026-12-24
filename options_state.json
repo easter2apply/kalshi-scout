@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798125618.401212
+  "updated": 1798125915.75106
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1798095919.7999625
  },
  "equity": [
-  [
-   1796766620,
-   695.0
-  ],
   [
    1796767512,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1798125034,
    695.0
+  ],
+  [
+   1798125916,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,16 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": null,
-   "t": 1797435023.2863615,
-   "text": "\ud83d\udc40 DIA 10:25 ET: Strong close above the range high. Waiting for the next candle to hold above and make a new high.",
-   "title": "DIA breakout watch",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8305,6 +8295,16 @@
    "title": "SPY CALL (opening range breakout)",
    "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on SPY's levels.",
    "who": null
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": false,
+   "t": 1798125917.6814623,
+   "text": "\ud83d\uded1 SPY ORB signal finished on SPY: stop on SPY (-1.0R). No option was held (signal only).",
+   "title": "SPY ORB signal finished",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-23",
- "last_deploy": 1798125325.8060863,
- "last_full_run": 1798125618.401212,
- "last_run": 1798125618.401212,
+ "last_deploy": 1798125918.598073,
+ "last_full_run": 1798125915.75106,
+ "last_run": 1798125915.75106,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10019,12 +10019,19 @@
       274.03,
       273.65,
       273.81
+     ],
+     [
+      "10:20",
+      273.69,
+      273.79,
+      273.56,
+      273.75
      ]
     ],
-    "checked": 1798125618.401212,
+    "checked": 1798125915.75106,
     "entered": false,
     "events": [],
-    "last": 273.815,
+    "last": 273.75,
     "orh": 275.545,
     "orl": 273.5,
     "pair": "AMZN",
@@ -10092,12 +10099,19 @@
       504.0,
       503.93,
       504.0
+     ],
+     [
+      "10:20",
+      503.78,
+      503.78,
+      503.78,
+      503.78
      ]
     ],
-    "checked": 1798125618.401212,
+    "checked": 1798125915.75106,
     "entered": false,
     "events": [],
-    "last": 504.0,
+    "last": 503.78,
     "orh": 503.285,
     "orl": 502.13,
     "pair": "DIA",
@@ -10177,9 +10191,16 @@
       739.94,
       739.52,
       739.55
+     ],
+     [
+      "10:20",
+      739.53,
+      739.57,
+      739.13,
+      739.45
      ]
     ],
-    "checked": 1798125618.401212,
+    "checked": 1798125915.75106,
     "entered": true,
     "events": [
      {
@@ -10193,19 +10214,26 @@
       "mins": 615,
       "t": "10:15",
       "txt": "LONG at 739.55, stop 739.20, target 740.08"
+     },
+     {
+      "kind": "sl",
+      "mins": 620,
+      "t": "10:20",
+      "txt": "Stop hit: \u22121R"
      }
     ],
-    "last": 739.55,
+    "last": 739.45,
     "orh": 739.05,
     "orl": 736.31,
     "pair": "SPY",
     "paper_only": true,
-    "phase": "long",
+    "phase": "done",
     "sent": [
      "range",
-     "610:pend"
+     "610:pend",
+     "exit:620"
     ],
-    "status": "LONG trade open",
+    "status": "Trade finished: -1.0R",
     "trade": {
      "be": false,
      "dir": 1,
@@ -10213,9 +10241,9 @@
      "entry_label": "10:15",
      "entry_mins": 615,
      "entry_t": "2026-12-24T15:15:00",
-     "exit_mins": null,
+     "exit_mins": 620,
      "one_r": 0.3549999999999045,
-     "result": null,
+     "result": -1.0,
      "stop": 739.195,
      "stop0": 739.195,
      "target": 740.0824999999998
