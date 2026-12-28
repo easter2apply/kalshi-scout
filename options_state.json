@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798471515.274621
+  "updated": 1798471821.172589
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -7107,16 +7107,6 @@
    "kind": "event",
    "lines": [],
    "ok": true,
-   "t": 1797447014.6167338,
-   "text": "\ud83d\udd12 DIA 1:45 ET: 1R reached. Stop moves to breakeven at 478.98 (DIA level). The trade can't lose on DIA's move now.",
-   "title": "DIA stop to breakeven",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": true,
    "t": 1797451517.1128352,
    "text": "\ud83c\udfaf DIA ORB signal finished on DIA: target +1.5R on DIA (+1.5R). No option was held (signal only).",
    "title": "DIA ORB signal finished",
@@ -8305,6 +8295,16 @@
    "title": "SPY breakout failed",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1798471823.669933,
+   "text": "\ud83d\udc40 SPY 10:25 ET: Strong close above the range high. Waiting for the next candle to hold above and make a new high.",
+   "title": "SPY breakout watch",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-27",
- "last_deploy": 1798471224.8355992,
- "last_full_run": 1798471515.274621,
- "last_run": 1798471515.274621,
+ "last_deploy": 1798471824.5222564,
+ "last_full_run": 1798471821.172589,
+ "last_run": 1798471821.172589,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10010,9 +10010,16 @@
       274.62,
       274.24,
       274.3
+     ],
+     [
+      "10:25",
+      274.33,
+      274.93,
+      274.33,
+      274.75
      ]
     ],
-    "checked": 1798471515.274621,
+    "checked": 1798471821.172589,
     "entered": true,
     "events": [
      {
@@ -10028,7 +10035,7 @@
       "txt": "LONG at 274.27, stop 272.90, target 276.32"
      }
     ],
-    "last": 274.3,
+    "last": 274.755,
     "orh": 273.29,
     "orl": 271.91,
     "pair": "AMZN",
@@ -10125,12 +10132,19 @@
       503.64,
       503.64,
       503.64
+     ],
+     [
+      "10:25",
+      503.84,
+      503.91,
+      503.83,
+      503.91
      ]
     ],
-    "checked": 1798471515.274621,
+    "checked": 1798471821.172589,
     "entered": false,
     "events": [],
-    "last": 503.64,
+    "last": 503.91,
     "orh": 503.78,
     "orl": 502.57,
     "pair": "DIA",
@@ -10217,9 +10231,16 @@
       737.39,
       736.69,
       736.82
+     ],
+     [
+      "10:25",
+      736.73,
+      737.35,
+      736.73,
+      737.35
      ]
     ],
-    "checked": 1798471515.274621,
+    "checked": 1798471821.172589,
     "entered": false,
     "events": [
      {
@@ -10233,19 +10254,26 @@
       "mins": 615,
       "t": "10:15",
       "txt": "Breakout failed: price came back to the range high"
+     },
+     {
+      "kind": "pend",
+      "mins": 625,
+      "t": "10:25",
+      "txt": "Strong close above the range high. Waiting for the next candle to hold above and make a new high"
      }
     ],
-    "last": 736.82,
+    "last": 737.35,
     "orh": 737.3,
     "orl": 734.79,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
      "range",
      "610:pend",
-     "615:fail"
+     "615:fail",
+     "625:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close above the range high. Waiting for the next candle to hold above and make a new high",
     "trade": null
    }
   }
@@ -10304,11 +10332,11 @@
    "trend": -1
   },
   "AMZN": {
-   "adx": 21.834521593740753,
-   "atr_pips": 0.8067913868794064,
-   "bar": "2026-12-28T15:00:00",
-   "chg": 0.1387418306619429,
-   "close": 274.27,
+   "adx": 20.92031505993978,
+   "atr_pips": 0.8063062875820014,
+   "bar": "2026-12-28T15:15:00",
+   "chg": 0.31582021979627195,
+   "close": 274.755,
    "h4_trend": 1,
    "prec": 2,
    "ready": {
@@ -10320,33 +10348,32 @@
     "tf": "M15",
     "waiting": []
    },
-   "rsi": 57.036409374749,
+   "rsi": 59.78512707305907,
    "setup": "pullback 15m",
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
   },
   "DIA": {
-   "adx": 45.41320466328134,
-   "atr_pips": 0.6285990262619257,
-   "bar": "2026-12-28T15:00:00",
-   "chg": -0.15856970129432743,
-   "close": 503.71,
+   "adx": 44.013317101940466,
+   "atr_pips": 0.6122705220143498,
+   "bar": "2026-12-28T15:15:00",
+   "chg": -0.11892727597073713,
+   "close": 503.91,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 4,
+    "passed": 5,
     "session": true,
     "tf": "M15",
     "waiting": [
-     "MACD against us (up)",
      "1-hour trend disagrees"
     ]
    },
-   "rsi": 59.94642383200147,
+   "rsi": 61.147105570265474,
    "setup": "pullback 15m",
    "spread_pips": 0,
    "tradeable": true,
@@ -10508,26 +10535,27 @@
    "trend": -1
   },
   "SPY": {
-   "adx": 41.21659806726308,
-   "atr_pips": 1.3603803206402414,
-   "bar": "2026-12-28T15:00:00",
-   "chg": -0.3432061398767805,
-   "close": 737.54,
+   "adx": 38.50877051411482,
+   "atr_pips": 1.333567441622987,
+   "bar": "2026-12-28T15:15:00",
+   "chg": -0.368879040103775,
+   "close": 737.35,
    "h4_trend": -1,
    "prec": 2,
    "ready": {
     "dir": 1,
     "in_trade": false,
     "of": 6,
-    "passed": 5,
+    "passed": 4,
     "session": true,
     "tf": "M15",
     "waiting": [
+     "a pullback to the trend line or a fresh crossover",
      "1-hour trend disagrees"
     ]
    },
-   "rsi": 53.27697819381624,
-   "setup": "pullback 15m",
+   "rsi": 52.498638423803314,
+   "setup": null,
    "spread_pips": 0,
    "tradeable": true,
    "trend": 1
@@ -10936,18 +10964,18 @@
  "tg_offset": 225750262,
  "ticker": [
   {
-   "c": -0.34,
-   "p": "737.54",
+   "c": -0.37,
+   "p": "737.35",
    "s": "SPY"
   },
   {
-   "c": -0.16,
-   "p": "503.71",
+   "c": -0.12,
+   "p": "503.91",
    "s": "DIA"
   },
   {
-   "c": 0.14,
-   "p": "274.27",
+   "c": 0.32,
+   "p": "274.75",
    "s": "AMZN"
   }
  ],
