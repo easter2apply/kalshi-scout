@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798559422.611614
+  "updated": 1798559718.240609
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1003,8 +1003,8 @@
    "benched": 0,
    "news": 0,
    "opened": 0,
-   "rejected": 0,
-   "setups": 0,
+   "rejected": 1,
+   "setups": 1,
    "start_nav": 695.0
   }
  },
@@ -1019,10 +1019,6 @@
   "fetched": 1798530021.1090999
  },
  "equity": [
-  [
-   1797207920,
-   695.0
-  ],
   [
    1797208814,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1798558818,
    695.0
+  ],
+  [
+   1798559718,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,26 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": true,
-   "t": 1797522615.967356,
-   "text": "\ud83c\udfaf DIA ORB signal finished on DIA: target +1.5R on DIA (+1.5R). No option was held (signal only).",
-   "title": "DIA ORB signal finished",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
-   "ok": false,
-   "t": 1797523231.571253,
-   "text": "\ud83d\uded1 AMZN ORB signal finished on AMZN: stop on AMZN (-1.0R). No option was held (signal only).",
-   "title": "AMZN ORB signal finished",
-   "verdict": null,
-   "who": "The Quant"
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8212,6 +8192,57 @@
    "title": "AMZN breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": null,
+   "t": 1798559721.773713,
+   "text": "\ud83d\udc40 SPY 10:50 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
+   "title": "SPY breakout watch",
+   "verdict": null,
+   "who": "The Quant"
+  },
+  {
+   "kind": "vote",
+   "lines": [
+    {
+     "say": "The data says go. Opening range is $1.46 (0.54% of the price).",
+     "vote": true,
+     "who": "The Quant"
+    },
+    {
+     "say": "Hard no. Paused (drawdown over 35%).",
+     "vote": false,
+     "who": "Risk"
+    },
+    {
+     "say": "It's moving our way. Strong red 5-min close outside the range, then the next candle held and made a new low.",
+     "vote": true,
+     "who": "Momentum"
+    },
+    {
+     "say": "Clock agrees: Entry at 10:50 ET, inside the 10:00\u201312:00 window.",
+     "vote": true,
+     "who": "Time"
+    },
+    {
+     "say": "Begrudgingly yes: Stop $0.57 away, target 1.5\u00d7 that.",
+     "vote": true,
+     "who": "Doubt"
+    },
+    {
+     "say": "Breaking: StockTwits crowd is 11 to 3 bullish.",
+     "vote": false,
+     "who": "The Reporter"
+    }
+   ],
+   "ok": false,
+   "t": 1798559722.0949218,
+   "text": null,
+   "title": "AMZN PUT (opening range breakout)",
+   "verdict": "SIGNAL ONLY 4\u20132: paused (drawdown over 35%). Tracked on AMZN's levels.",
+   "who": null
   }
  ],
  "history": [
@@ -8862,43 +8893,51 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-28",
- "last_deploy": 1798559427.5358098,
- "last_full_run": 1798559422.611614,
- "last_run": 1798559422.611614,
+ "last_deploy": 1798559727.502875,
+ "last_full_run": 1798559718.240609,
+ "last_run": 1798559718.240609,
  "last_vote": {
   "approved": false,
   "ask": 0,
   "chart": {
    "closes": [
-    273.05,
-    272.945,
-    272.41,
-    272.92,
-    273.03,
-    273.04,
+    273.72,
+    273.99,
+    274.165,
+    274.19,
+    273.82,
+    274.26,
+    273.705,
+    273.46,
+    273.28,
+    273.42,
+    273.17,
+    273.215,
     272.9,
-    273.59,
-    274.27
+    273.12,
+    273.205,
+    273.0,
+    272.695
    ],
-   "entry": 274.27,
+   "entry": 272.695,
    "prec": 2,
-   "sl": 272.9,
+   "sl": 273.27,
    "tf": "5m",
-   "tp": 276.325
+   "tp": 271.8325
   },
-  "detail": "AMZN $274.27 \u00b7 stock stop 272.90 \u00b7 target 276.32",
+  "detail": "AMZN $272.69 \u00b7 stock stop 273.27 \u00b7 target 271.83",
   "edge": 0,
-  "label": "AMZN CALL (opening range breakout)",
-  "side": "CALL",
+  "label": "AMZN PUT (opening range breakout)",
+  "side": "PUT",
   "url": "https://app.alpaca.markets/",
   "votes": {
    "Doubt": [
     true,
-    "stop $1.37 away, target 1.5\u00d7 that"
+    "stop $0.57 away, target 1.5\u00d7 that"
    ],
    "Momentum": [
     true,
-    "strong green 5-min close outside the range, then the next candle held and made a new high"
+    "strong red 5-min close outside the range, then the next candle held and made a new low"
    ],
    "Risk": [
     false,
@@ -8906,18 +8945,18 @@
    ],
    "The Quant": [
     true,
-    "opening range is $1.38 (0.50% of the price)"
+    "opening range is $1.46 (0.54% of the price)"
    ],
    "The Reporter": [
-    true,
-    "no earnings before we'd sell; 3 headlines today, none against us; StockTwits 5 bullish / 3 bearish"
+    false,
+    "StockTwits crowd is 11 to 3 bullish"
    ],
    "Time": [
     true,
-    "entry at 10:10 ET, inside the 10:00\u201312:00 window"
+    "entry at 10:50 ET, inside the 10:00\u201312:00 window"
    ]
   },
-  "when": 1798470919.509587
+  "when": 1798559718.240609
  },
  "last_weekly": "2026-12-25",
  "lb_done": {
@@ -9952,10 +9991,17 @@
       273.27,
       272.98,
       273.0
+     ],
+     [
+      "10:50",
+      273.02,
+      273.02,
+      272.65,
+      272.69
      ]
     ],
-    "checked": 1798559422.611614,
-    "entered": false,
+    "checked": 1798559718.240609,
+    "entered": true,
     "events": [
      {
       "kind": "pend",
@@ -9974,21 +10020,41 @@
       "mins": 645,
       "t": "10:45",
       "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     },
+     {
+      "kind": "entry",
+      "mins": 650,
+      "t": "10:50",
+      "txt": "SHORT at 272.69, stop 273.27, target 271.83"
      }
     ],
-    "last": 273.0,
+    "last": 272.695,
     "orh": 274.585,
     "orl": 273.12,
     "pair": "AMZN",
-    "phase": "pending",
+    "paper_only": true,
+    "phase": "short",
     "sent": [
      "range",
      "630:pend",
      "635:fail",
      "645:pend"
     ],
-    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
-    "trade": null
+    "status": "SHORT trade open",
+    "trade": {
+     "be": false,
+     "dir": -1,
+     "entry": 272.695,
+     "entry_label": "10:50",
+     "entry_mins": 650,
+     "entry_t": "2026-12-29T15:50:00",
+     "exit_mins": null,
+     "one_r": 0.5749999999999886,
+     "result": null,
+     "stop": 273.27,
+     "stop0": 273.27,
+     "target": 271.8325
+    }
    },
    "DIA": {
     "candles": [
@@ -10075,12 +10141,19 @@
       503.57,
       503.57,
       503.57
+     ],
+     [
+      "10:50",
+      503.59,
+      503.61,
+      503.46,
+      503.46
      ]
     ],
-    "checked": 1798559422.611614,
+    "checked": 1798559718.240609,
     "entered": false,
     "events": [],
-    "last": 503.57,
+    "last": 503.46,
     "orh": 504.64,
     "orl": 503.46,
     "pair": "DIA",
@@ -10202,9 +10275,16 @@
       737.25,
       736.87,
       737.05
+     ],
+     [
+      "10:50",
+      736.99,
+      736.99,
+      736.4,
+      736.4
      ]
     ],
-    "checked": 1798559422.611614,
+    "checked": 1798559718.240609,
     "entered": false,
     "events": [
      {
@@ -10218,19 +10298,26 @@
       "mins": 615,
       "t": "10:15",
       "txt": "Breakdown failed: price came back to the range low"
+     },
+     {
+      "kind": "pend",
+      "mins": 650,
+      "t": "10:50",
+      "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
      }
     ],
-    "last": 737.05,
+    "last": 736.4,
     "orh": 738.63,
     "orl": 737.57,
     "pair": "SPY",
-    "phase": "wait",
+    "phase": "pending",
     "sent": [
      "range",
      "610:pend",
-     "615:fail"
+     "615:fail",
+     "650:pend"
     ],
-    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
+    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
     "trade": null
    }
   }
