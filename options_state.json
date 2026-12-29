@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798558516.457342
+  "updated": 1798558817.944199
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1798530021.1090999
  },
  "equity": [
-  [
-   1797207020,
-   695.0
-  ],
   [
    1797207920,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1798557914,
    695.0
+  ],
+  [
+   1798558818,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,47 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "Numbers check out: Opening range is $3.68 (1.42% of the price).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Blocked. Paused (drawdown over 35%).",
-     "vote": false,
-     "who": "Risk"
-    },
-    {
-     "say": "Engine's running: Strong green 5-min close outside the range, then the next candle held and made a new high.",
-     "vote": true,
-     "who": "Momentum"
-    },
-    {
-     "say": "Good window. Entry at 10:10 ET, inside the 10:00\u201312:00 window.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "Hm. Stop $1.76 away, target 1.5\u00d7 that. I can't argue.",
-     "vote": true,
-     "who": "Doubt"
-    },
-    {
-     "say": "Checked the wires: No earnings before we'd sell; 1 headline today, none against us; StockTwits 7 bullish / 5 bearish.",
-     "vote": true,
-     "who": "The Reporter"
-    }
-   ],
-   "ok": false,
-   "t": 1797520539.3912077,
-   "text": null,
-   "title": "AMZN CALL (opening range breakout)",
-   "verdict": "SIGNAL ONLY 5\u20131: paused (drawdown over 35%). Tracked on AMZN's levels.",
-   "who": null
-  },
   {
    "kind": "event",
    "lines": [],
@@ -8243,6 +8202,16 @@
    "title": "AMZN breakout watch",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": false,
+   "t": 1798558821.67207,
+   "text": "\u21a9\ufe0f AMZN 10:35 ET: Breakdown failed: price came back to the range low. No trade, still watching.",
+   "title": "AMZN breakout failed",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8893,9 +8862,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-28",
- "last_deploy": 1798558518.772783,
- "last_full_run": 1798558516.457342,
- "last_run": 1798558516.457342,
+ "last_deploy": 1798558822.858774,
+ "last_full_run": 1798558817.944199,
+ "last_run": 1798558817.944199,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9962,9 +9931,16 @@
       273.23,
       272.89,
       272.9
+     ],
+     [
+      "10:35",
+      272.9,
+      273.17,
+      272.87,
+      273.12
      ]
     ],
-    "checked": 1798558516.457342,
+    "checked": 1798558817.944199,
     "entered": false,
     "events": [
      {
@@ -9972,18 +9948,25 @@
       "mins": 630,
       "t": "10:30",
       "txt": "Strong close below the range low. Waiting for the next candle to hold below and make a new low"
+     },
+     {
+      "kind": "fail",
+      "mins": 635,
+      "t": "10:35",
+      "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 272.9,
+    "last": 273.12,
     "orh": 274.585,
     "orl": 273.12,
     "pair": "AMZN",
-    "phase": "pending",
+    "phase": "wait",
     "sent": [
      "range",
-     "630:pend"
+     "630:pend",
+     "635:fail"
     ],
-    "status": "Strong close below the range low. Waiting for the next candle to hold below and make a new low",
+    "status": "Range set. Watching for a strong 5-min close outside it until 12:00 ET",
     "trade": null
    },
    "DIA": {
@@ -10066,7 +10049,7 @@
       503.82
      ]
     ],
-    "checked": 1798558516.457342,
+    "checked": 1798558817.944199,
     "entered": false,
     "events": [],
     "last": 503.82,
@@ -10170,9 +10153,16 @@
       737.5,
       737.14,
       737.19
+     ],
+     [
+      "10:35",
+      737.21,
+      737.58,
+      737.21,
+      737.49
      ]
     ],
-    "checked": 1798558516.457342,
+    "checked": 1798558817.944199,
     "entered": false,
     "events": [
      {
@@ -10188,7 +10178,7 @@
       "txt": "Breakdown failed: price came back to the range low"
      }
     ],
-    "last": 737.19,
+    "last": 737.485,
     "orh": 738.63,
     "orl": 737.57,
     "pair": "SPY",
