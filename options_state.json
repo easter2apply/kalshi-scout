@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798554618.811466
+  "updated": 1798554914.733738
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -8956,8 +8956,8 @@
  },
  "last_daily": "2026-12-28",
  "last_deploy": 1798554316.9209242,
- "last_full_run": 1798554618.811466,
- "last_run": 1798554618.811466,
+ "last_full_run": 1798554914.733738,
+ "last_run": 1798554914.733738,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -9933,45 +9933,69 @@
   "date": "2026-12-29",
   "pairs": {
    "AMZN": {
-    "candles": [],
-    "checked": 1798554618.811466,
+    "candles": [
+     [
+      "9:30",
+      273.27,
+      274.06,
+      273.12,
+      273.72
+     ]
+    ],
+    "checked": 1798554914.733738,
     "entered": false,
     "events": [],
-    "last": null,
-    "orh": null,
-    "orl": null,
+    "last": 273.72,
+    "orh": 274.06,
+    "orl": 273.12,
     "pair": "AMZN",
     "phase": "building",
     "sent": [],
-    "status": "Waiting for the 9:30 ET open",
+    "status": "Building the opening range until 10:00 ET",
     "trade": null
    },
    "DIA": {
-    "candles": [],
-    "checked": 1798554618.811466,
+    "candles": [
+     [
+      "9:30",
+      503.46,
+      504.19,
+      503.46,
+      504.02
+     ]
+    ],
+    "checked": 1798554914.733738,
     "entered": false,
     "events": [],
-    "last": null,
-    "orh": null,
-    "orl": null,
+    "last": 504.02,
+    "orh": 504.19,
+    "orl": 503.46,
     "pair": "DIA",
     "phase": "building",
     "sent": [],
-    "status": "Waiting for the 9:30 ET open",
+    "status": "Building the opening range until 10:00 ET",
     "trade": null
    },
    "SPY": {
-    "candles": [],
-    "checked": 1798554618.811466,
+    "candles": [
+     [
+      "9:30",
+      737.64,
+      738.56,
+      737.64,
+      738.25
+     ]
+    ],
+    "checked": 1798554914.733738,
     "entered": false,
     "events": [],
-    "last": null,
-    "orh": null,
-    "orl": null,
+    "last": 738.245,
+    "orh": 738.56,
+    "orl": 737.64,
     "pair": "SPY",
     "phase": "building",
     "sent": [],
-    "status": "Waiting for the 9:30 ET open",
+    "status": "Building the opening range until 10:00 ET",
     "trade": null
    }
   }
