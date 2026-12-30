@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798647623.808265
+  "updated": 1798647917.541613
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -1019,10 +1019,6 @@
   "fetched": 1798616723.4849534
  },
  "equity": [
-  [
-   1797296111,
-   695.0
-  ],
   [
    1797297013,
    695.0
@@ -7018,6 +7014,10 @@
   [
    1798647017,
    695.0
+  ],
+  [
+   1798647918,
+   695.0
   ]
  ],
  "errors": [
@@ -7103,47 +7103,6 @@
   }
  ],
  "feed": [
-  {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "Clean read: Opening range is $2.31 (0.47% of the price).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Not on my watch: Paused (drawdown over 35%).",
-     "vote": false,
-     "who": "Risk"
-    },
-    {
-     "say": "Feel that push? Strong green 5-min close outside the range, then the next candle held and made a new high.",
-     "vote": true,
-     "who": "Momentum"
-    },
-    {
-     "say": "Timing's right. Entry at 10:25 ET, inside the 10:00\u201312:00 window.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "...fine. Stop $0.45 away, target 1.5\u00d7 that. I'll allow it.",
-     "vote": true,
-     "who": "Doubt"
-    },
-    {
-     "say": "My sources say no. StockTwits crowd is 12 to 4 bearish.",
-     "vote": false,
-     "who": "The Reporter"
-    }
-   ],
-   "ok": false,
-   "t": 1797607821.1349652,
-   "text": null,
-   "title": "DIA CALL (opening range breakout)",
-   "verdict": "SIGNAL ONLY 4\u20132: paused (drawdown over 35%). Tracked on DIA's levels.",
-   "who": null
-  },
   {
    "kind": "vote",
    "lines": [
@@ -8274,6 +8233,16 @@
    "title": "SPY stop to breakeven",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": true,
+   "t": 1798647921.7382421,
+   "text": "\ud83c\udfaf SPY ORB signal finished on SPY: target +1.5R on SPY (+1.5R). No option was held (signal only).",
+   "title": "SPY ORB signal finished",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8924,9 +8893,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-29",
- "last_deploy": 1798647020.660434,
- "last_full_run": 1798647623.808265,
- "last_run": 1798647623.808265,
+ "last_deploy": 1798647922.7968183,
+ "last_full_run": 1798647917.541613,
+ "last_run": 1798647917.541613,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10060,9 +10029,16 @@
       273.71,
       273.31,
       273.38
+     ],
+     [
+      "11:20",
+      273.39,
+      273.54,
+      273.22,
+      273.22
      ]
     ],
-    "checked": 1798647623.808265,
+    "checked": 1798647917.541613,
     "entered": false,
     "events": [
      {
@@ -10078,7 +10054,7 @@
       "txt": "Breakout failed: price came back to the range high"
      }
     ],
-    "last": 273.38,
+    "last": 273.22,
     "orh": 275.1,
     "orl": 273.37,
     "pair": "AMZN",
@@ -10234,7 +10210,7 @@
       501.04
      ]
     ],
-    "checked": 1798647623.808265,
+    "checked": 1798647917.541613,
     "entered": false,
     "events": [],
     "last": 501.04,
@@ -10401,9 +10377,16 @@
       732.71,
       732.21,
       732.23
+     ],
+     [
+      "11:20",
+      732.47,
+      732.62,
+      731.91,
+      731.91
      ]
     ],
-    "checked": 1798647623.808265,
+    "checked": 1798647917.541613,
     "entered": true,
     "events": [
      {
@@ -10423,20 +10406,27 @@
       "mins": 665,
       "t": "11:05",
       "txt": "1R reached. Stop moves to breakeven at 734.45"
+     },
+     {
+      "kind": "tp",
+      "mins": 680,
+      "t": "11:20",
+      "txt": "Target hit: +1.5R"
      }
     ],
-    "last": 732.23,
+    "last": 731.91,
     "orh": 736.925,
     "orl": 735.82,
     "pair": "SPY",
     "paper_only": true,
-    "phase": "short",
+    "phase": "done",
     "sent": [
      "range",
      "625:pend",
-     "665:be"
+     "665:be",
+     "exit:680"
     ],
-    "status": "SHORT trade open, stop at breakeven",
+    "status": "Trade finished: +1.5R",
     "trade": {
      "be": true,
      "dir": -1,
@@ -10444,9 +10434,9 @@
      "entry_label": "10:30",
      "entry_mins": 630,
      "entry_t": "2026-12-30T15:30:00",
-     "exit_mins": null,
+     "exit_mins": 680,
      "one_r": 1.599999999999909,
-     "result": null,
+     "result": 1.5,
      "stop": 734.45,
      "stop0": 736.05,
      "target": 732.0500000000002
