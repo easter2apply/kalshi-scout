@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798737312.819689
+  "updated": 1798737616.381893
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -7106,16 +7106,6 @@
   {
    "kind": "event",
    "lines": [],
-   "ok": null,
-   "t": 1797872118.9630253,
-   "text": "\ud83d\udc40 SPY 11:50 ET: Strong close below the range low. Waiting for the next candle to hold below and make a new low.",
-   "title": "SPY breakout watch",
-   "verdict": null,
-   "who": "The Quant"
-  },
-  {
-   "kind": "event",
-   "lines": [],
    "ok": false,
    "t": 1797872427.120455,
    "text": "\u21a9\ufe0f SPY 11:55 ET: Breakdown failed: price came back to the range low. No trade, still watching.",
@@ -8305,6 +8295,16 @@
    "title": "DIA ORB signal finished",
    "verdict": null,
    "who": "The Quant"
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": true,
+   "t": 1798737618.9226773,
+   "text": "\ud83c\udfaf SPY ORB signal finished on SPY: target +1.5R on SPY (+1.5R). No option was held (signal only).",
+   "title": "SPY ORB signal finished",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8955,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-30",
- "last_deploy": 1798737039.5764403,
- "last_full_run": 1798737312.819689,
- "last_run": 1798737312.819689,
+ "last_deploy": 1798737619.8678434,
+ "last_full_run": 1798737616.381893,
+ "last_run": 1798737616.381893,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10179,9 +10179,16 @@
       268.09,
       267.85,
       267.85
+     ],
+     [
+      "12:15",
+      267.85,
+      267.89,
+      267.69,
+      267.75
      ]
     ],
-    "checked": 1798737312.819689,
+    "checked": 1798737616.381893,
     "entered": true,
     "events": [
      {
@@ -10197,7 +10204,7 @@
       "txt": "SHORT at 268.05, stop 268.73, target 267.02"
      }
     ],
-    "last": 267.85,
+    "last": 267.75,
     "orh": 271.795,
     "orl": 268.68,
     "pair": "AMZN",
@@ -10434,9 +10441,16 @@
       492.96,
       492.91,
       492.91
+     ],
+     [
+      "12:15",
+      492.73,
+      492.73,
+      492.59,
+      492.59
      ]
     ],
-    "checked": 1798737312.819689,
+    "checked": 1798737616.381893,
     "entered": true,
     "events": [
      {
@@ -10464,7 +10478,7 @@
       "txt": "Target hit: +1.5R"
      }
     ],
-    "last": 492.91,
+    "last": 492.59,
     "orh": 497.49,
     "orl": 495.365,
     "pair": "DIA",
@@ -10724,9 +10738,16 @@
       721.0,
       720.45,
       720.48
+     ],
+     [
+      "12:15",
+      720.44,
+      720.46,
+      720.13,
+      720.23
      ]
     ],
-    "checked": 1798737312.819689,
+    "checked": 1798737616.381893,
     "entered": true,
     "events": [
      {
@@ -10758,22 +10779,29 @@
       "mins": 685,
       "t": "11:25",
       "txt": "1R reached. Stop moves to breakeven at 723.34"
+     },
+     {
+      "kind": "tp",
+      "mins": 735,
+      "t": "12:15",
+      "txt": "Target hit: +1.5R"
      }
     ],
-    "last": 720.48,
+    "last": 720.23,
     "orh": 729.16,
     "orl": 724.96,
     "pair": "SPY",
     "paper_only": true,
-    "phase": "short",
+    "phase": "done",
     "sent": [
      "range",
      "620:pend",
      "625:fail",
      "630:pend",
-     "685:be"
+     "685:be",
+     "exit:735"
     ],
-    "status": "SHORT trade open, stop at breakeven",
+    "status": "Trade finished: +1.5R",
     "trade": {
      "be": true,
      "dir": -1,
@@ -10781,9 +10809,9 @@
      "entry_label": "10:35",
      "entry_mins": 635,
      "entry_t": "2026-12-31T15:35:00",
-     "exit_mins": null,
+     "exit_mins": 735,
      "one_r": 2.034999999999968,
-     "result": null,
+     "result": 1.5,
      "stop": 723.34,
      "stop0": 725.375,
      "target": 720.2875000000001
