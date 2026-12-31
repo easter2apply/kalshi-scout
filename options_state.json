@@ -5,7 +5,7 @@
   "nav": 695.0,
   "options_level": 3,
   "unrealized": 0,
-  "updated": 1798734615.38767
+  "updated": 1798734910.797894
  },
  "alpaca_alerted": 1797102623.481264,
  "bot_username": "eJaaySignals_bot",
@@ -7104,47 +7104,6 @@
  ],
  "feed": [
   {
-   "kind": "vote",
-   "lines": [
-    {
-     "say": "Clean read: Opening range is $1.44 (0.29% of the price).",
-     "vote": true,
-     "who": "The Quant"
-    },
-    {
-     "say": "Not on my watch: Paused (drawdown over 35%).",
-     "vote": false,
-     "who": "Risk"
-    },
-    {
-     "say": "Feel that push? Strong green 5-min close outside the range, then the next candle held and made a new high.",
-     "vote": true,
-     "who": "Momentum"
-    },
-    {
-     "say": "Timing's right. Entry at 10:55 ET, inside the 10:00\u201312:00 window.",
-     "vote": true,
-     "who": "Time"
-    },
-    {
-     "say": "...fine. Stop $0.32 away, target 1.5\u00d7 that. I'll allow it.",
-     "vote": true,
-     "who": "Doubt"
-    },
-    {
-     "say": "My sources say no. StockTwits crowd is 15 to 2 bearish.",
-     "vote": false,
-     "who": "The Reporter"
-    }
-   ],
-   "ok": false,
-   "t": 1797868826.1774733,
-   "text": null,
-   "title": "DIA CALL (opening range breakout)",
-   "verdict": "SIGNAL ONLY 4\u20132: paused (drawdown over 35%). Tracked on DIA's levels.",
-   "who": null
-  },
-  {
    "kind": "event",
    "lines": [],
    "ok": false,
@@ -8336,6 +8295,16 @@
    "title": "AMZN PUT (opening range breakout)",
    "verdict": "SIGNAL ONLY 4\u20132: paused (drawdown over 35%). Tracked on AMZN's levels.",
    "who": null
+  },
+  {
+   "kind": "event",
+   "lines": [],
+   "ok": true,
+   "t": 1798734913.3619537,
+   "text": "\ud83d\udd12 DIA 11:30 ET: 1R reached. Stop moves to breakeven at 494.33 (DIA level). The trade can't lose on DIA's move now.",
+   "title": "DIA stop to breakeven",
+   "verdict": null,
+   "who": "The Quant"
   }
  ],
  "history": [
@@ -8986,9 +8955,9 @@
   "SPY:ORB": "2026-10-15T14:30:00"
  },
  "last_daily": "2026-12-30",
- "last_deploy": 1798734621.00586,
- "last_full_run": 1798734615.38767,
- "last_run": 1798734615.38767,
+ "last_deploy": 1798734914.2808862,
+ "last_full_run": 1798734910.797894,
+ "last_run": 1798734910.797894,
  "last_vote": {
   "approved": false,
   "ask": 0,
@@ -10147,9 +10116,16 @@
       268.44,
       267.97,
       268.05
+     ],
+     [
+      "11:30",
+      267.95,
+      268.3,
+      267.95,
+      268.24
      ]
     ],
-    "checked": 1798734615.38767,
+    "checked": 1798734910.797894,
     "entered": true,
     "events": [
      {
@@ -10165,7 +10141,7 @@
       "txt": "SHORT at 268.05, stop 268.73, target 267.02"
      }
     ],
-    "last": 268.045,
+    "last": 268.24,
     "orh": 271.795,
     "orl": 268.68,
     "pair": "AMZN",
@@ -10339,9 +10315,16 @@
       493.63,
       493.63,
       493.63
+     ],
+     [
+      "11:30",
+      493.28,
+      493.43,
+      493.28,
+      493.43
      ]
     ],
-    "checked": 1798734615.38767,
+    "checked": 1798734910.797894,
     "entered": true,
     "events": [
      {
@@ -10355,9 +10338,15 @@
       "mins": 640,
       "t": "10:40",
       "txt": "SHORT at 494.33, stop 495.14, target 493.11"
+     },
+     {
+      "kind": "be",
+      "mins": 690,
+      "t": "11:30",
+      "txt": "1R reached. Stop moves to breakeven at 494.33"
      }
     ],
-    "last": 493.63,
+    "last": 493.43,
     "orh": 497.49,
     "orl": 495.365,
     "pair": "DIA",
@@ -10365,11 +10354,12 @@
     "phase": "short",
     "sent": [
      "range",
-     "635:pend"
+     "635:pend",
+     "690:be"
     ],
-    "status": "SHORT trade open",
+    "status": "SHORT trade open, stop at breakeven",
     "trade": {
-     "be": false,
+     "be": true,
      "dir": -1,
      "entry": 494.33,
      "entry_label": "10:40",
@@ -10378,7 +10368,7 @@
      "exit_mins": null,
      "one_r": 0.8149999999999977,
      "result": null,
-     "stop": 495.145,
+     "stop": 494.33,
      "stop0": 495.145,
      "target": 493.10749999999996
     }
@@ -10552,9 +10542,16 @@
       721.87,
       720.87,
       720.96
+     ],
+     [
+      "11:30",
+      720.97,
+      721.75,
+      720.79,
+      721.33
      ]
     ],
-    "checked": 1798734615.38767,
+    "checked": 1798734910.797894,
     "entered": true,
     "events": [
      {
@@ -10588,7 +10585,7 @@
       "txt": "1R reached. Stop moves to breakeven at 723.34"
      }
     ],
-    "last": 720.96,
+    "last": 721.33,
     "orh": 729.16,
     "orl": 724.96,
     "pair": "SPY",
